@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.duckdb
+*.duckdb.wal
+data/warehouse_parquet/
+service_account*.json

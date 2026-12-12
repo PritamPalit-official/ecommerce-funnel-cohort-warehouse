@@ -1,0 +1,3207 @@
+{
+  "execution_mode": "local_duckdb_synthetic_thelook_schema",
+  "grain_audit": {
+    "raw_order_item_rows": 13397,
+    "distinct_order_item_ids": 13385,
+    "duplicate_order_item_rows": 12
+  },
+  "raw_events_rows": 100066,
+  "sessionized_rows": 44992,
+  "local_pruning_benchmark": {
+    "unpartitioned_parquet_bytes": 353915,
+    "pruned_partition_bytes": 86315,
+    "local_bytes_reduction_pct": 75.61,
+    "query_slice": "2024-01 to 2024-03, order_status='Complete'"
+  },
+  "channel_ltv_6m": [
+    {
+      "traffic_source": "Organic",
+      "buyers": 1229,
+      "m0_margin_per_buyer": 66.5,
+      "m6_cumulative_ltv_margin": 117.98,
+      "m6_cumulative_net_revenue": 237.38
+    },
+    {
+      "traffic_source": "Email",
+      "buyers": 832,
+      "m0_margin_per_buyer": 64.94,
+      "m6_cumulative_ltv_margin": 109.38,
+      "m6_cumulative_net_revenue": 220.37
+    },
+    {
+      "traffic_source": "Search",
+      "buyers": 1935,
+      "m0_margin_per_buyer": 65.92,
+      "m6_cumulative_ltv_margin": 99.77,
+      "m6_cumulative_net_revenue": 200.34
+    },
+    {
+      "traffic_source": "Facebook",
+      "buyers": 660,
+      "m0_margin_per_buyer": 66.42,
+      "m6_cumulative_ltv_margin": 94.98,
+      "m6_cumulative_net_revenue": 191.36
+    },
+    {
+      "traffic_source": "Display",
+      "buyers": 409,
+      "m0_margin_per_buyer": 64.82,
+      "m6_cumulative_ltv_margin": 84.21,
+      "m6_cumulative_net_revenue": 170.04
+    }
+  ],
+  "category_return_rates": [
+    {
+      "category": "Footwear",
+      "department": "Men",
+      "total_items": 909,
+      "returned_items": 152.0,
+      "cancelled_items": 78.0,
+      "return_rate_pct": 16.72,
+      "cancel_rate_pct": 8.58,
+      "realized_net_revenue": 78663.53,
+      "realized_gross_margin": 39874.99
+    },
+    {
+      "category": "Footwear",
+      "department": "Women",
+      "total_items": 1174,
+      "returned_items": 195.0,
+      "cancelled_items": 78.0,
+      "return_rate_pct": 16.61,
+      "cancel_rate_pct": 6.64,
+      "realized_net_revenue": 99997.09,
+      "realized_gross_margin": 48960.45
+    },
+    {
+      "category": "Jeans",
+      "department": "Women",
+      "total_items": 936,
+      "returned_items": 143.0,
+      "cancelled_items": 67.0,
+      "return_rate_pct": 15.28,
+      "cancel_rate_pct": 7.16,
+      "realized_net_revenue": 77018.25,
+      "realized_gross_margin": 37905.11
+    },
+    {
+      "category": "Jeans",
+      "department": "Men",
+      "total_items": 1343,
+      "returned_items": 166.0,
+      "cancelled_items": 113.0,
+      "return_rate_pct": 12.36,
+      "cancel_rate_pct": 8.41,
+      "realized_net_revenue": 117794.03,
+      "realized_gross_margin": 59446.07
+    },
+    {
+      "category": "Outerwear & Coats",
+      "department": "Women",
+      "total_items": 1202,
+      "returned_items": 146.0,
+      "cancelled_items": 98.0,
+      "return_rate_pct": 12.15,
+      "cancel_rate_pct": 8.15,
+      "realized_net_revenue": 104181.5,
+      "realized_gross_margin": 50295.11
+    },
+    {
+      "category": "Tops & Tees",
+      "department": "Women",
+      "total_items": 1277,
+      "returned_items": 136.0,
+      "cancelled_items": 111.0,
+      "return_rate_pct": 10.65,
+      "cancel_rate_pct": 8.69,
+      "realized_net_revenue": 105331.92,
+      "realized_gross_margin": 52434.84
+    },
+    {
+      "category": "Outerwear & Coats",
+      "department": "Men",
+      "total_items": 1087,
+      "returned_items": 112.0,
+      "cancelled_items": 94.0,
+      "return_rate_pct": 10.3,
+      "cancel_rate_pct": 8.65,
+      "realized_net_revenue": 86091.27,
+      "realized_gross_margin": 43708.0
+    },
+    {
+      "category": "Active",
+      "department": "Men",
+      "total_items": 1198,
+      "returned_items": 120.0,
+      "cancelled_items": 95.0,
+      "return_rate_pct": 10.02,
+      "cancel_rate_pct": 7.93,
+      "realized_net_revenue": 99113.02,
+      "realized_gross_margin": 49253.11
+    },
+    {
+      "category": "Active",
+      "department": "Women",
+      "total_items": 1190,
+      "returned_items": 103.0,
+      "cancelled_items": 87.0,
+      "return_rate_pct": 8.66,
+      "cancel_rate_pct": 7.31,
+      "realized_net_revenue": 102239.71,
+      "realized_gross_margin": 50995.89
+    },
+    {
+      "category": "Tops & Tees",
+      "department": "Men",
+      "total_items": 958,
+      "returned_items": 79.0,
+      "cancelled_items": 80.0,
+      "return_rate_pct": 8.25,
+      "cancel_rate_pct": 8.35,
+      "realized_net_revenue": 81028.7,
+      "realized_gross_margin": 38916.48
+    },
+    {
+      "category": "Accessories",
+      "department": "Men",
+      "total_items": 1095,
+      "returned_items": 50.0,
+      "cancelled_items": 88.0,
+      "return_rate_pct": 4.57,
+      "cancel_rate_pct": 8.04,
+      "realized_net_revenue": 103084.83,
+      "realized_gross_margin": 51487.59
+    },
+    {
+      "category": "Accessories",
+      "department": "Women",
+      "total_items": 1016,
+      "returned_items": 44.0,
+      "cancelled_items": 74.0,
+      "return_rate_pct": 4.33,
+      "cancel_rate_pct": 7.28,
+      "realized_net_revenue": 86481.11,
+      "realized_gross_margin": 43986.43
+    }
+  ],
+  "funnel_conversion": [
+    {
+      "traffic_source": "Search",
+      "browser": "Chrome",
+      "total_sessions": 6302,
+      "home_sessions": 6302.0,
+      "product_sessions": 4970.0,
+      "cart_sessions": 2157.0,
+      "purchase_sessions": 1142.0,
+      "session_to_product_pct": 78.86,
+      "product_to_cart_pct": 43.4,
+      "cart_to_purchase_pct": 52.94,
+      "overall_session_cvr_pct": 18.12
+    },
+    {
+      "traffic_source": "Search",
+      "browser": "Chrome Mobile",
+      "total_sessions": 4521,
+      "home_sessions": 4521.0,
+      "product_sessions": 3240.0,
+      "cart_sessions": 1212.0,
+      "purchase_sessions": 355.0,
+      "session_to_product_pct": 71.67,
+      "product_to_cart_pct": 37.41,
+      "cart_to_purchase_pct": 29.29,
+      "overall_session_cvr_pct": 7.85
+    },
+    {
+      "traffic_source": "Search",
+      "browser": "Safari Mobile",
+      "total_sessions": 3354,
+      "home_sessions": 3354.0,
+      "product_sessions": 2451.0,
+      "cart_sessions": 945.0,
+      "purchase_sessions": 301.0,
+      "session_to_product_pct": 73.08,
+      "product_to_cart_pct": 38.56,
+      "cart_to_purchase_pct": 31.85,
+      "overall_session_cvr_pct": 8.97
+    },
+    {
+      "traffic_source": "Organic",
+      "browser": "Chrome",
+      "total_sessions": 3272,
+      "home_sessions": 3272.0,
+      "product_sessions": 2554.0,
+      "cart_sessions": 1152.0,
+      "purchase_sessions": 739.0,
+      "session_to_product_pct": 78.06,
+      "product_to_cart_pct": 45.11,
+      "cart_to_purchase_pct": 64.15,
+      "overall_session_cvr_pct": 22.59
+    },
+    {
+      "traffic_source": "Search",
+      "browser": "Safari",
+      "total_sessions": 2922,
+      "home_sessions": 2922.0,
+      "product_sessions": 2301.0,
+      "cart_sessions": 976.0,
+      "purchase_sessions": 498.0,
+      "session_to_product_pct": 78.75,
+      "product_to_cart_pct": 42.42,
+      "cart_to_purchase_pct": 51.02,
+      "overall_session_cvr_pct": 17.04
+    },
+    {
+      "traffic_source": "Organic",
+      "browser": "Chrome Mobile",
+      "total_sessions": 2395,
+      "home_sessions": 2395.0,
+      "product_sessions": 1705.0,
+      "cart_sessions": 663.0,
+      "purchase_sessions": 256.0,
+      "session_to_product_pct": 71.19,
+      "product_to_cart_pct": 38.89,
+      "cart_to_purchase_pct": 38.61,
+      "overall_session_cvr_pct": 10.69
+    },
+    {
+      "traffic_source": "Email",
+      "browser": "Chrome",
+      "total_sessions": 2185,
+      "home_sessions": 2185.0,
+      "product_sessions": 1723.0,
+      "cart_sessions": 747.0,
+      "purchase_sessions": 485.0,
+      "session_to_product_pct": 78.86,
+      "product_to_cart_pct": 43.35,
+      "cart_to_purchase_pct": 64.93,
+      "overall_session_cvr_pct": 22.2
+    },
+    {
+      "traffic_source": "Facebook",
+      "browser": "Chrome",
+      "total_sessions": 2142,
+      "home_sessions": 2142.0,
+      "product_sessions": 1721.0,
+      "cart_sessions": 740.0,
+      "purchase_sessions": 375.0,
+      "session_to_product_pct": 80.35,
+      "product_to_cart_pct": 43.0,
+      "cart_to_purchase_pct": 50.68,
+      "overall_session_cvr_pct": 17.51
+    },
+    {
+      "traffic_source": "Organic",
+      "browser": "Safari Mobile",
+      "total_sessions": 1761,
+      "home_sessions": 1761.0,
+      "product_sessions": 1249.0,
+      "cart_sessions": 491.0,
+      "purchase_sessions": 187.0,
+      "session_to_product_pct": 70.93,
+      "product_to_cart_pct": 39.31,
+      "cart_to_purchase_pct": 38.09,
+      "overall_session_cvr_pct": 10.62
+    },
+    {
+      "traffic_source": "Organic",
+      "browser": "Safari",
+      "total_sessions": 1556,
+      "home_sessions": 1556.0,
+      "product_sessions": 1206.0,
+      "cart_sessions": 540.0,
+      "purchase_sessions": 364.0,
+      "session_to_product_pct": 77.51,
+      "product_to_cart_pct": 44.78,
+      "cart_to_purchase_pct": 67.41,
+      "overall_session_cvr_pct": 23.39
+    },
+    {
+      "traffic_source": "Facebook",
+      "browser": "Chrome Mobile",
+      "total_sessions": 1540,
+      "home_sessions": 1540.0,
+      "product_sessions": 1112.0,
+      "cart_sessions": 401.0,
+      "purchase_sessions": 127.0,
+      "session_to_product_pct": 72.21,
+      "product_to_cart_pct": 36.06,
+      "cart_to_purchase_pct": 31.67,
+      "overall_session_cvr_pct": 8.25
+    },
+    {
+      "traffic_source": "Email",
+      "browser": "Chrome Mobile",
+      "total_sessions": 1526,
+      "home_sessions": 1526.0,
+      "product_sessions": 1105.0,
+      "cart_sessions": 426.0,
+      "purchase_sessions": 136.0,
+      "session_to_product_pct": 72.41,
+      "product_to_cart_pct": 38.55,
+      "cart_to_purchase_pct": 31.92,
+      "overall_session_cvr_pct": 8.91
+    },
+    {
+      "traffic_source": "Search",
+      "browser": "Firefox",
+      "total_sessions": 1510,
+      "home_sessions": 1510.0,
+      "product_sessions": 1177.0,
+      "cart_sessions": 484.0,
+      "purchase_sessions": 254.0,
+      "session_to_product_pct": 77.95,
+      "product_to_cart_pct": 41.12,
+      "cart_to_purchase_pct": 52.48,
+      "overall_session_cvr_pct": 16.82
+    },
+    {
+      "traffic_source": "Display",
+      "browser": "Chrome",
+      "total_sessions": 1323,
+      "home_sessions": 1323.0,
+      "product_sessions": 1044.0,
+      "cart_sessions": 434.0,
+      "purchase_sessions": 228.0,
+      "session_to_product_pct": 78.91,
+      "product_to_cart_pct": 41.57,
+      "cart_to_purchase_pct": 52.53,
+      "overall_session_cvr_pct": 17.23
+    },
+    {
+      "traffic_source": "Email",
+      "browser": "Safari Mobile",
+      "total_sessions": 1136,
+      "home_sessions": 1136.0,
+      "product_sessions": 818.0,
+      "cart_sessions": 316.0,
+      "purchase_sessions": 107.0,
+      "session_to_product_pct": 72.01,
+      "product_to_cart_pct": 38.63,
+      "cart_to_purchase_pct": 33.86,
+      "overall_session_cvr_pct": 9.42
+    },
+    {
+      "traffic_source": "Facebook",
+      "browser": "Safari Mobile",
+      "total_sessions": 1126,
+      "home_sessions": 1126.0,
+      "product_sessions": 787.0,
+      "cart_sessions": 301.0,
+      "purchase_sessions": 95.0,
+      "session_to_product_pct": 69.89,
+      "product_to_cart_pct": 38.25,
+      "cart_to_purchase_pct": 31.56,
+      "overall_session_cvr_pct": 8.44
+    },
+    {
+      "traffic_source": "Email",
+      "browser": "Safari",
+      "total_sessions": 1043,
+      "home_sessions": 1043.0,
+      "product_sessions": 846.0,
+      "cart_sessions": 375.0,
+      "purchase_sessions": 236.0,
+      "session_to_product_pct": 81.11,
+      "product_to_cart_pct": 44.33,
+      "cart_to_purchase_pct": 62.93,
+      "overall_session_cvr_pct": 22.63
+    },
+    {
+      "traffic_source": "Facebook",
+      "browser": "Safari",
+      "total_sessions": 1033,
+      "home_sessions": 1033.0,
+      "product_sessions": 805.0,
+      "cart_sessions": 380.0,
+      "purchase_sessions": 199.0,
+      "session_to_product_pct": 77.93,
+      "product_to_cart_pct": 47.2,
+      "cart_to_purchase_pct": 52.37,
+      "overall_session_cvr_pct": 19.26
+    },
+    {
+      "traffic_source": "Display",
+      "browser": "Chrome Mobile",
+      "total_sessions": 950,
+      "home_sessions": 950.0,
+      "product_sessions": 692.0,
+      "cart_sessions": 265.0,
+      "purchase_sessions": 95.0,
+      "session_to_product_pct": 72.84,
+      "product_to_cart_pct": 38.29,
+      "cart_to_purchase_pct": 35.85,
+      "overall_session_cvr_pct": 10.0
+    },
+    {
+      "traffic_source": "Organic",
+      "browser": "Firefox",
+      "total_sessions": 769,
+      "home_sessions": 769.0,
+      "product_sessions": 605.0,
+      "cart_sessions": 271.0,
+      "purchase_sessions": 166.0,
+      "session_to_product_pct": 78.67,
+      "product_to_cart_pct": 44.79,
+      "cart_to_purchase_pct": 61.25,
+      "overall_session_cvr_pct": 21.59
+    },
+    {
+      "traffic_source": "Display",
+      "browser": "Safari Mobile",
+      "total_sessions": 650,
+      "home_sessions": 650.0,
+      "product_sessions": 454.0,
+      "cart_sessions": 158.0,
+      "purchase_sessions": 47.0,
+      "session_to_product_pct": 69.85,
+      "product_to_cart_pct": 34.8,
+      "cart_to_purchase_pct": 29.75,
+      "overall_session_cvr_pct": 7.23
+    },
+    {
+      "traffic_source": "Display",
+      "browser": "Safari",
+      "total_sessions": 604,
+      "home_sessions": 604.0,
+      "product_sessions": 475.0,
+      "cart_sessions": 202.0,
+      "purchase_sessions": 118.0,
+      "session_to_product_pct": 78.64,
+      "product_to_cart_pct": 42.53,
+      "cart_to_purchase_pct": 58.42,
+      "overall_session_cvr_pct": 19.54
+    },
+    {
+      "traffic_source": "Email",
+      "browser": "Firefox",
+      "total_sessions": 552,
+      "home_sessions": 552.0,
+      "product_sessions": 439.0,
+      "cart_sessions": 206.0,
+      "purchase_sessions": 134.0,
+      "session_to_product_pct": 79.53,
+      "product_to_cart_pct": 46.92,
+      "cart_to_purchase_pct": 65.05,
+      "overall_session_cvr_pct": 24.28
+    },
+    {
+      "traffic_source": "Facebook",
+      "browser": "Firefox",
+      "total_sessions": 525,
+      "home_sessions": 525.0,
+      "product_sessions": 426.0,
+      "cart_sessions": 185.0,
+      "purchase_sessions": 97.0,
+      "session_to_product_pct": 81.14,
+      "product_to_cart_pct": 43.43,
+      "cart_to_purchase_pct": 52.43,
+      "overall_session_cvr_pct": 18.48
+    },
+    {
+      "traffic_source": "Display",
+      "browser": "Firefox",
+      "total_sessions": 295,
+      "home_sessions": 295.0,
+      "product_sessions": 232.0,
+      "cart_sessions": 101.0,
+      "purchase_sessions": 50.0,
+      "session_to_product_pct": 78.64,
+      "product_to_cart_pct": 43.53,
+      "cart_to_purchase_pct": 49.5,
+      "overall_session_cvr_pct": 16.95
+    }
+  ],
+  "cohort_retention_ltv": [
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 0,
+      "active_users": 20,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 61.02,
+      "cumulative_ltv_margin_per_user": 61.02
+    },
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 1,
+      "active_users": 2,
+      "retention_pct": 10.0,
+      "period_margin_per_user": 2.63,
+      "cumulative_ltv_margin_per_user": 63.65
+    },
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 2,
+      "active_users": 4,
+      "retention_pct": 20.0,
+      "period_margin_per_user": 12.45,
+      "cumulative_ltv_margin_per_user": 76.1
+    },
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 3,
+      "active_users": 2,
+      "retention_pct": 10.0,
+      "period_margin_per_user": 4.59,
+      "cumulative_ltv_margin_per_user": 80.69
+    },
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 4,
+      "active_users": 2,
+      "retention_pct": 10.0,
+      "period_margin_per_user": 6.66,
+      "cumulative_ltv_margin_per_user": 87.35
+    },
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 5,
+      "active_users": 3,
+      "retention_pct": 15.0,
+      "period_margin_per_user": 15.3,
+      "cumulative_ltv_margin_per_user": 102.65
+    },
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 6,
+      "active_users": 1,
+      "retention_pct": 5.0,
+      "period_margin_per_user": 2.4,
+      "cumulative_ltv_margin_per_user": 105.05
+    },
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 7,
+      "active_users": 2,
+      "retention_pct": 10.0,
+      "period_margin_per_user": 7.71,
+      "cumulative_ltv_margin_per_user": 112.76
+    },
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 8,
+      "active_users": 1,
+      "retention_pct": 5.0,
+      "period_margin_per_user": 1.77,
+      "cumulative_ltv_margin_per_user": 114.53
+    },
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 9,
+      "active_users": 1,
+      "retention_pct": 5.0,
+      "period_margin_per_user": 0.62,
+      "cumulative_ltv_margin_per_user": 115.15
+    },
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 10,
+      "active_users": 2,
+      "retention_pct": 10.0,
+      "period_margin_per_user": 7.55,
+      "cumulative_ltv_margin_per_user": 122.7
+    },
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 11,
+      "active_users": 1,
+      "retention_pct": 5.0,
+      "period_margin_per_user": 8.97,
+      "cumulative_ltv_margin_per_user": 131.67
+    },
+    {
+      "cohort_month": "2023-01-01",
+      "cohort_users": 20,
+      "month_offset": 12,
+      "active_users": 1,
+      "retention_pct": 5.0,
+      "period_margin_per_user": 1.87,
+      "cumulative_ltv_margin_per_user": 133.53
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 0,
+      "active_users": 50,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 71.18,
+      "cumulative_ltv_margin_per_user": 71.18
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 1,
+      "active_users": 4,
+      "retention_pct": 8.0,
+      "period_margin_per_user": 7.92,
+      "cumulative_ltv_margin_per_user": 79.1
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 2,
+      "active_users": 4,
+      "retention_pct": 8.0,
+      "period_margin_per_user": 5.13,
+      "cumulative_ltv_margin_per_user": 84.23
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 3,
+      "active_users": 1,
+      "retention_pct": 2.0,
+      "period_margin_per_user": 1.87,
+      "cumulative_ltv_margin_per_user": 86.11
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 4,
+      "active_users": 7,
+      "retention_pct": 14.0,
+      "period_margin_per_user": 9.58,
+      "cumulative_ltv_margin_per_user": 95.69
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 5,
+      "active_users": 3,
+      "retention_pct": 6.0,
+      "period_margin_per_user": 5.07,
+      "cumulative_ltv_margin_per_user": 100.76
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 6,
+      "active_users": 1,
+      "retention_pct": 2.0,
+      "period_margin_per_user": 1.81,
+      "cumulative_ltv_margin_per_user": 102.57
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 7,
+      "active_users": 5,
+      "retention_pct": 10.0,
+      "period_margin_per_user": 7.14,
+      "cumulative_ltv_margin_per_user": 109.71
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 8,
+      "active_users": 5,
+      "retention_pct": 10.0,
+      "period_margin_per_user": 8.17,
+      "cumulative_ltv_margin_per_user": 117.87
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 9,
+      "active_users": 2,
+      "retention_pct": 4.0,
+      "period_margin_per_user": 2.04,
+      "cumulative_ltv_margin_per_user": 119.91
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 10,
+      "active_users": 4,
+      "retention_pct": 8.0,
+      "period_margin_per_user": 3.77,
+      "cumulative_ltv_margin_per_user": 123.69
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 11,
+      "active_users": 2,
+      "retention_pct": 4.0,
+      "period_margin_per_user": 4.3,
+      "cumulative_ltv_margin_per_user": 127.99
+    },
+    {
+      "cohort_month": "2023-02-01",
+      "cohort_users": 50,
+      "month_offset": 12,
+      "active_users": 1,
+      "retention_pct": 2.0,
+      "period_margin_per_user": 0.79,
+      "cumulative_ltv_margin_per_user": 128.78
+    },
+    {
+      "cohort_month": "2023-03-01",
+      "cohort_users": 77,
+      "month_offset": 0,
+      "active_users": 77,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 66.4,
+      "cumulative_ltv_margin_per_user": 66.4
+    },
+    {
+      "cohort_month": "2023-03-01",
+      "cohort_users": 77,
+      "month_offset": 1,
+      "active_users": 9,
+      "retention_pct": 11.69,
+      "period_margin_per_user": 7.79,
+      "cumulative_ltv_margin_per_user": 74.19
+    },
+    {
+      "cohort_month": "2023-03-01",
+      "cohort_users": 77,
+      "month_offset": 2,
+      "active_users": 12,
+      "retention_pct": 15.58,
+      "period_margin_per_user": 9.82,
+      "cumulative_ltv_margin_per_user": 84.01
+    },
+    {
+      "cohort_month": "2023-03-01",
+      "cohort_users": 77,
+      "month_offset": 3,
+      "active_users": 17,
+      "retention_pct": 22.08,
+      "period_margin_per_user": 17.09,
+      "cumulative_ltv_margin_per_user": 101.1
+    },
+    {
+      "cohort_month": "2023-03-01",
+      "cohort_users": 77,
+      "month_offset": 4,
+      "active_users": 6,
+      "retention_pct": 7.79,
+      "period_margin_per_user": 4.5,
+      "cumulative_ltv_margin_per_user": 105.6
+    },
+    {
+      "cohort_month": "2023-03-01",
+      "cohort_users": 77,
+      "month_offset": 5,
+      "active_users": 9,
+      "retention_pct": 11.69,
+      "period_margin_per_user": 6.55,
+      "cumulative_ltv_margin_per_user": 112.15
+    },
+    {
+      "cohort_month": "2023-03-01",
+      "cohort_users": 77,
+      "month_offset": 6,
+      "active_users": 10,
+      "retention_pct": 12.99,
+      "period_margin_per_user": 6.7,
+      "cumulative_ltv_margin_per_user": 118.85
+    },
+    {
+      "cohort_month": "2023-03-01",
+      "cohort_users": 77,
+      "month_offset": 7,
+      "active_users": 4,
+      "retention_pct": 5.19,
+      "period_margin_per_user": 4.15,
+      "cumulative_ltv_margin_per_user": 123.0
+    },
+    {
+      "cohort_month": "2023-03-01",
+      "cohort_users": 77,
+      "month_offset": 8,
+      "active_users": 6,
+      "retention_pct": 7.79,
+      "period_margin_per_user": 7.64,
+      "cumulative_ltv_margin_per_user": 130.64
+    },
+    {
+      "cohort_month": "2023-03-01",
+      "cohort_users": 77,
+      "month_offset": 9,
+      "active_users": 3,
+      "retention_pct": 3.9,
+      "period_margin_per_user": 1.87,
+      "cumulative_ltv_margin_per_user": 132.51
+    },
+    {
+      "cohort_month": "2023-03-01",
+      "cohort_users": 77,
+      "month_offset": 10,
+      "active_users": 2,
+      "retention_pct": 2.6,
+      "period_margin_per_user": 1.07,
+      "cumulative_ltv_margin_per_user": 133.58
+    },
+    {
+      "cohort_month": "2023-03-01",
+      "cohort_users": 77,
+      "month_offset": 11,
+      "active_users": 2,
+      "retention_pct": 2.6,
+      "period_margin_per_user": 1.69,
+      "cumulative_ltv_margin_per_user": 135.27
+    },
+    {
+      "cohort_month": "2023-04-01",
+      "cohort_users": 123,
+      "month_offset": 0,
+      "active_users": 123,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 62.86,
+      "cumulative_ltv_margin_per_user": 62.86
+    },
+    {
+      "cohort_month": "2023-04-01",
+      "cohort_users": 123,
+      "month_offset": 1,
+      "active_users": 17,
+      "retention_pct": 13.82,
+      "period_margin_per_user": 11.98,
+      "cumulative_ltv_margin_per_user": 74.84
+    },
+    {
+      "cohort_month": "2023-04-01",
+      "cohort_users": 123,
+      "month_offset": 2,
+      "active_users": 22,
+      "retention_pct": 17.89,
+      "period_margin_per_user": 16.06,
+      "cumulative_ltv_margin_per_user": 90.9
+    },
+    {
+      "cohort_month": "2023-04-01",
+      "cohort_users": 123,
+      "month_offset": 3,
+      "active_users": 17,
+      "retention_pct": 13.82,
+      "period_margin_per_user": 7.74,
+      "cumulative_ltv_margin_per_user": 98.64
+    },
+    {
+      "cohort_month": "2023-04-01",
+      "cohort_users": 123,
+      "month_offset": 4,
+      "active_users": 7,
+      "retention_pct": 5.69,
+      "period_margin_per_user": 3.89,
+      "cumulative_ltv_margin_per_user": 102.53
+    },
+    {
+      "cohort_month": "2023-04-01",
+      "cohort_users": 123,
+      "month_offset": 5,
+      "active_users": 9,
+      "retention_pct": 7.32,
+      "period_margin_per_user": 4.0,
+      "cumulative_ltv_margin_per_user": 106.53
+    },
+    {
+      "cohort_month": "2023-04-01",
+      "cohort_users": 123,
+      "month_offset": 6,
+      "active_users": 8,
+      "retention_pct": 6.5,
+      "period_margin_per_user": 5.37,
+      "cumulative_ltv_margin_per_user": 111.9
+    },
+    {
+      "cohort_month": "2023-04-01",
+      "cohort_users": 123,
+      "month_offset": 7,
+      "active_users": 5,
+      "retention_pct": 4.07,
+      "period_margin_per_user": 2.58,
+      "cumulative_ltv_margin_per_user": 114.48
+    },
+    {
+      "cohort_month": "2023-04-01",
+      "cohort_users": 123,
+      "month_offset": 8,
+      "active_users": 7,
+      "retention_pct": 5.69,
+      "period_margin_per_user": 2.56,
+      "cumulative_ltv_margin_per_user": 117.04
+    },
+    {
+      "cohort_month": "2023-04-01",
+      "cohort_users": 123,
+      "month_offset": 9,
+      "active_users": 3,
+      "retention_pct": 2.44,
+      "period_margin_per_user": 1.02,
+      "cumulative_ltv_margin_per_user": 118.05
+    },
+    {
+      "cohort_month": "2023-04-01",
+      "cohort_users": 123,
+      "month_offset": 10,
+      "active_users": 3,
+      "retention_pct": 2.44,
+      "period_margin_per_user": 1.5,
+      "cumulative_ltv_margin_per_user": 119.55
+    },
+    {
+      "cohort_month": "2023-04-01",
+      "cohort_users": 123,
+      "month_offset": 11,
+      "active_users": 2,
+      "retention_pct": 1.63,
+      "period_margin_per_user": 0.97,
+      "cumulative_ltv_margin_per_user": 120.52
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 0,
+      "active_users": 143,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 60.41,
+      "cumulative_ltv_margin_per_user": 60.41
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 1,
+      "active_users": 15,
+      "retention_pct": 10.49,
+      "period_margin_per_user": 6.6,
+      "cumulative_ltv_margin_per_user": 67.01
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 2,
+      "active_users": 26,
+      "retention_pct": 18.18,
+      "period_margin_per_user": 12.52,
+      "cumulative_ltv_margin_per_user": 79.52
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 3,
+      "active_users": 17,
+      "retention_pct": 11.89,
+      "period_margin_per_user": 7.74,
+      "cumulative_ltv_margin_per_user": 87.26
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 4,
+      "active_users": 12,
+      "retention_pct": 8.39,
+      "period_margin_per_user": 6.76,
+      "cumulative_ltv_margin_per_user": 94.02
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 5,
+      "active_users": 11,
+      "retention_pct": 7.69,
+      "period_margin_per_user": 4.62,
+      "cumulative_ltv_margin_per_user": 98.64
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 6,
+      "active_users": 8,
+      "retention_pct": 5.59,
+      "period_margin_per_user": 2.19,
+      "cumulative_ltv_margin_per_user": 100.83
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 7,
+      "active_users": 8,
+      "retention_pct": 5.59,
+      "period_margin_per_user": 3.1,
+      "cumulative_ltv_margin_per_user": 103.93
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 8,
+      "active_users": 9,
+      "retention_pct": 6.29,
+      "period_margin_per_user": 4.16,
+      "cumulative_ltv_margin_per_user": 108.09
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 9,
+      "active_users": 6,
+      "retention_pct": 4.2,
+      "period_margin_per_user": 3.18,
+      "cumulative_ltv_margin_per_user": 111.28
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 10,
+      "active_users": 1,
+      "retention_pct": 0.7,
+      "period_margin_per_user": 0.95,
+      "cumulative_ltv_margin_per_user": 112.23
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 11,
+      "active_users": 4,
+      "retention_pct": 2.8,
+      "period_margin_per_user": 1.76,
+      "cumulative_ltv_margin_per_user": 113.99
+    },
+    {
+      "cohort_month": "2023-05-01",
+      "cohort_users": 143,
+      "month_offset": 12,
+      "active_users": 2,
+      "retention_pct": 1.4,
+      "period_margin_per_user": 0.49,
+      "cumulative_ltv_margin_per_user": 114.48
+    },
+    {
+      "cohort_month": "2023-06-01",
+      "cohort_users": 184,
+      "month_offset": 0,
+      "active_users": 184,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 63.02,
+      "cumulative_ltv_margin_per_user": 63.02
+    },
+    {
+      "cohort_month": "2023-06-01",
+      "cohort_users": 184,
+      "month_offset": 1,
+      "active_users": 19,
+      "retention_pct": 10.33,
+      "period_margin_per_user": 8.89,
+      "cumulative_ltv_margin_per_user": 71.92
+    },
+    {
+      "cohort_month": "2023-06-01",
+      "cohort_users": 184,
+      "month_offset": 2,
+      "active_users": 29,
+      "retention_pct": 15.76,
+      "period_margin_per_user": 11.7,
+      "cumulative_ltv_margin_per_user": 83.62
+    },
+    {
+      "cohort_month": "2023-06-01",
+      "cohort_users": 184,
+      "month_offset": 3,
+      "active_users": 19,
+      "retention_pct": 10.33,
+      "period_margin_per_user": 5.99,
+      "cumulative_ltv_margin_per_user": 89.61
+    },
+    {
+      "cohort_month": "2023-06-01",
+      "cohort_users": 184,
+      "month_offset": 4,
+      "active_users": 17,
+      "retention_pct": 9.24,
+      "period_margin_per_user": 5.19,
+      "cumulative_ltv_margin_per_user": 94.8
+    },
+    {
+      "cohort_month": "2023-06-01",
+      "cohort_users": 184,
+      "month_offset": 5,
+      "active_users": 12,
+      "retention_pct": 6.52,
+      "period_margin_per_user": 4.4,
+      "cumulative_ltv_margin_per_user": 99.2
+    },
+    {
+      "cohort_month": "2023-06-01",
+      "cohort_users": 184,
+      "month_offset": 6,
+      "active_users": 8,
+      "retention_pct": 4.35,
+      "period_margin_per_user": 2.65,
+      "cumulative_ltv_margin_per_user": 101.85
+    },
+    {
+      "cohort_month": "2023-06-01",
+      "cohort_users": 184,
+      "month_offset": 7,
+      "active_users": 6,
+      "retention_pct": 3.26,
+      "period_margin_per_user": 1.78,
+      "cumulative_ltv_margin_per_user": 103.64
+    },
+    {
+      "cohort_month": "2023-06-01",
+      "cohort_users": 184,
+      "month_offset": 8,
+      "active_users": 4,
+      "retention_pct": 2.17,
+      "period_margin_per_user": 1.12,
+      "cumulative_ltv_margin_per_user": 104.76
+    },
+    {
+      "cohort_month": "2023-06-01",
+      "cohort_users": 184,
+      "month_offset": 9,
+      "active_users": 3,
+      "retention_pct": 1.63,
+      "period_margin_per_user": 0.92,
+      "cumulative_ltv_margin_per_user": 105.67
+    },
+    {
+      "cohort_month": "2023-06-01",
+      "cohort_users": 184,
+      "month_offset": 10,
+      "active_users": 2,
+      "retention_pct": 1.09,
+      "period_margin_per_user": 0.47,
+      "cumulative_ltv_margin_per_user": 106.14
+    },
+    {
+      "cohort_month": "2023-06-01",
+      "cohort_users": 184,
+      "month_offset": 11,
+      "active_users": 2,
+      "retention_pct": 1.09,
+      "period_margin_per_user": 0.67,
+      "cumulative_ltv_margin_per_user": 106.81
+    },
+    {
+      "cohort_month": "2023-07-01",
+      "cohort_users": 201,
+      "month_offset": 0,
+      "active_users": 201,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 60.7,
+      "cumulative_ltv_margin_per_user": 60.7
+    },
+    {
+      "cohort_month": "2023-07-01",
+      "cohort_users": 201,
+      "month_offset": 1,
+      "active_users": 22,
+      "retention_pct": 10.95,
+      "period_margin_per_user": 7.45,
+      "cumulative_ltv_margin_per_user": 68.15
+    },
+    {
+      "cohort_month": "2023-07-01",
+      "cohort_users": 201,
+      "month_offset": 2,
+      "active_users": 40,
+      "retention_pct": 19.9,
+      "period_margin_per_user": 13.96,
+      "cumulative_ltv_margin_per_user": 82.11
+    },
+    {
+      "cohort_month": "2023-07-01",
+      "cohort_users": 201,
+      "month_offset": 3,
+      "active_users": 22,
+      "retention_pct": 10.95,
+      "period_margin_per_user": 6.07,
+      "cumulative_ltv_margin_per_user": 88.18
+    },
+    {
+      "cohort_month": "2023-07-01",
+      "cohort_users": 201,
+      "month_offset": 4,
+      "active_users": 12,
+      "retention_pct": 5.97,
+      "period_margin_per_user": 3.41,
+      "cumulative_ltv_margin_per_user": 91.59
+    },
+    {
+      "cohort_month": "2023-07-01",
+      "cohort_users": 201,
+      "month_offset": 5,
+      "active_users": 14,
+      "retention_pct": 6.97,
+      "period_margin_per_user": 5.36,
+      "cumulative_ltv_margin_per_user": 96.94
+    },
+    {
+      "cohort_month": "2023-07-01",
+      "cohort_users": 201,
+      "month_offset": 6,
+      "active_users": 19,
+      "retention_pct": 9.45,
+      "period_margin_per_user": 7.31,
+      "cumulative_ltv_margin_per_user": 104.26
+    },
+    {
+      "cohort_month": "2023-07-01",
+      "cohort_users": 201,
+      "month_offset": 7,
+      "active_users": 7,
+      "retention_pct": 3.48,
+      "period_margin_per_user": 2.47,
+      "cumulative_ltv_margin_per_user": 106.73
+    },
+    {
+      "cohort_month": "2023-07-01",
+      "cohort_users": 201,
+      "month_offset": 8,
+      "active_users": 4,
+      "retention_pct": 1.99,
+      "period_margin_per_user": 0.73,
+      "cumulative_ltv_margin_per_user": 107.45
+    },
+    {
+      "cohort_month": "2023-07-01",
+      "cohort_users": 201,
+      "month_offset": 9,
+      "active_users": 4,
+      "retention_pct": 1.99,
+      "period_margin_per_user": 1.4,
+      "cumulative_ltv_margin_per_user": 108.85
+    },
+    {
+      "cohort_month": "2023-07-01",
+      "cohort_users": 201,
+      "month_offset": 11,
+      "active_users": 2,
+      "retention_pct": 1.0,
+      "period_margin_per_user": 0.4,
+      "cumulative_ltv_margin_per_user": 109.25
+    },
+    {
+      "cohort_month": "2023-07-01",
+      "cohort_users": 201,
+      "month_offset": 12,
+      "active_users": 3,
+      "retention_pct": 1.49,
+      "period_margin_per_user": 0.96,
+      "cumulative_ltv_margin_per_user": 110.21
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 0,
+      "active_users": 219,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 69.31,
+      "cumulative_ltv_margin_per_user": 69.31
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 1,
+      "active_users": 25,
+      "retention_pct": 11.42,
+      "period_margin_per_user": 6.93,
+      "cumulative_ltv_margin_per_user": 76.25
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 2,
+      "active_users": 40,
+      "retention_pct": 18.26,
+      "period_margin_per_user": 11.95,
+      "cumulative_ltv_margin_per_user": 88.2
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 3,
+      "active_users": 28,
+      "retention_pct": 12.79,
+      "period_margin_per_user": 8.68,
+      "cumulative_ltv_margin_per_user": 96.88
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 4,
+      "active_users": 20,
+      "retention_pct": 9.13,
+      "period_margin_per_user": 5.54,
+      "cumulative_ltv_margin_per_user": 102.42
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 5,
+      "active_users": 17,
+      "retention_pct": 7.76,
+      "period_margin_per_user": 5.33,
+      "cumulative_ltv_margin_per_user": 107.75
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 6,
+      "active_users": 16,
+      "retention_pct": 7.31,
+      "period_margin_per_user": 5.28,
+      "cumulative_ltv_margin_per_user": 113.03
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 7,
+      "active_users": 14,
+      "retention_pct": 6.39,
+      "period_margin_per_user": 4.44,
+      "cumulative_ltv_margin_per_user": 117.47
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 8,
+      "active_users": 4,
+      "retention_pct": 1.83,
+      "period_margin_per_user": 1.37,
+      "cumulative_ltv_margin_per_user": 118.84
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 9,
+      "active_users": 6,
+      "retention_pct": 2.74,
+      "period_margin_per_user": 1.49,
+      "cumulative_ltv_margin_per_user": 120.33
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 10,
+      "active_users": 7,
+      "retention_pct": 3.2,
+      "period_margin_per_user": 1.59,
+      "cumulative_ltv_margin_per_user": 121.92
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 11,
+      "active_users": 7,
+      "retention_pct": 3.2,
+      "period_margin_per_user": 2.27,
+      "cumulative_ltv_margin_per_user": 124.19
+    },
+    {
+      "cohort_month": "2023-08-01",
+      "cohort_users": 219,
+      "month_offset": 12,
+      "active_users": 2,
+      "retention_pct": 0.91,
+      "period_margin_per_user": 1.03,
+      "cumulative_ltv_margin_per_user": 125.22
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 0,
+      "active_users": 207,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 69.09,
+      "cumulative_ltv_margin_per_user": 69.09
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 1,
+      "active_users": 21,
+      "retention_pct": 10.14,
+      "period_margin_per_user": 8.0,
+      "cumulative_ltv_margin_per_user": 77.09
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 2,
+      "active_users": 31,
+      "retention_pct": 14.98,
+      "period_margin_per_user": 9.11,
+      "cumulative_ltv_margin_per_user": 86.2
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 3,
+      "active_users": 31,
+      "retention_pct": 14.98,
+      "period_margin_per_user": 9.56,
+      "cumulative_ltv_margin_per_user": 95.76
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 4,
+      "active_users": 16,
+      "retention_pct": 7.73,
+      "period_margin_per_user": 4.24,
+      "cumulative_ltv_margin_per_user": 99.99
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 5,
+      "active_users": 15,
+      "retention_pct": 7.25,
+      "period_margin_per_user": 5.7,
+      "cumulative_ltv_margin_per_user": 105.7
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 6,
+      "active_users": 10,
+      "retention_pct": 4.83,
+      "period_margin_per_user": 3.02,
+      "cumulative_ltv_margin_per_user": 108.72
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 7,
+      "active_users": 12,
+      "retention_pct": 5.8,
+      "period_margin_per_user": 4.31,
+      "cumulative_ltv_margin_per_user": 113.03
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 8,
+      "active_users": 10,
+      "retention_pct": 4.83,
+      "period_margin_per_user": 4.11,
+      "cumulative_ltv_margin_per_user": 117.13
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 9,
+      "active_users": 5,
+      "retention_pct": 2.42,
+      "period_margin_per_user": 1.01,
+      "cumulative_ltv_margin_per_user": 118.15
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 10,
+      "active_users": 7,
+      "retention_pct": 3.38,
+      "period_margin_per_user": 1.9,
+      "cumulative_ltv_margin_per_user": 120.05
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 11,
+      "active_users": 6,
+      "retention_pct": 2.9,
+      "period_margin_per_user": 1.65,
+      "cumulative_ltv_margin_per_user": 121.69
+    },
+    {
+      "cohort_month": "2023-09-01",
+      "cohort_users": 207,
+      "month_offset": 12,
+      "active_users": 2,
+      "retention_pct": 0.97,
+      "period_margin_per_user": 0.68,
+      "cumulative_ltv_margin_per_user": 122.38
+    },
+    {
+      "cohort_month": "2023-10-01",
+      "cohort_users": 266,
+      "month_offset": 0,
+      "active_users": 266,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 66.42,
+      "cumulative_ltv_margin_per_user": 66.42
+    },
+    {
+      "cohort_month": "2023-10-01",
+      "cohort_users": 266,
+      "month_offset": 1,
+      "active_users": 31,
+      "retention_pct": 11.65,
+      "period_margin_per_user": 7.61,
+      "cumulative_ltv_margin_per_user": 74.03
+    },
+    {
+      "cohort_month": "2023-10-01",
+      "cohort_users": 266,
+      "month_offset": 2,
+      "active_users": 42,
+      "retention_pct": 15.79,
+      "period_margin_per_user": 10.5,
+      "cumulative_ltv_margin_per_user": 84.54
+    },
+    {
+      "cohort_month": "2023-10-01",
+      "cohort_users": 266,
+      "month_offset": 3,
+      "active_users": 45,
+      "retention_pct": 16.92,
+      "period_margin_per_user": 11.67,
+      "cumulative_ltv_margin_per_user": 96.21
+    },
+    {
+      "cohort_month": "2023-10-01",
+      "cohort_users": 266,
+      "month_offset": 4,
+      "active_users": 20,
+      "retention_pct": 7.52,
+      "period_margin_per_user": 5.17,
+      "cumulative_ltv_margin_per_user": 101.37
+    },
+    {
+      "cohort_month": "2023-10-01",
+      "cohort_users": 266,
+      "month_offset": 5,
+      "active_users": 21,
+      "retention_pct": 7.89,
+      "period_margin_per_user": 5.49,
+      "cumulative_ltv_margin_per_user": 106.86
+    },
+    {
+      "cohort_month": "2023-10-01",
+      "cohort_users": 266,
+      "month_offset": 6,
+      "active_users": 9,
+      "retention_pct": 3.38,
+      "period_margin_per_user": 1.38,
+      "cumulative_ltv_margin_per_user": 108.24
+    },
+    {
+      "cohort_month": "2023-10-01",
+      "cohort_users": 266,
+      "month_offset": 7,
+      "active_users": 11,
+      "retention_pct": 4.14,
+      "period_margin_per_user": 2.53,
+      "cumulative_ltv_margin_per_user": 110.77
+    },
+    {
+      "cohort_month": "2023-10-01",
+      "cohort_users": 266,
+      "month_offset": 8,
+      "active_users": 8,
+      "retention_pct": 3.01,
+      "period_margin_per_user": 2.61,
+      "cumulative_ltv_margin_per_user": 113.38
+    },
+    {
+      "cohort_month": "2023-10-01",
+      "cohort_users": 266,
+      "month_offset": 9,
+      "active_users": 5,
+      "retention_pct": 1.88,
+      "period_margin_per_user": 1.13,
+      "cumulative_ltv_margin_per_user": 114.5
+    },
+    {
+      "cohort_month": "2023-10-01",
+      "cohort_users": 266,
+      "month_offset": 10,
+      "active_users": 2,
+      "retention_pct": 0.75,
+      "period_margin_per_user": 0.52,
+      "cumulative_ltv_margin_per_user": 115.02
+    },
+    {
+      "cohort_month": "2023-10-01",
+      "cohort_users": 266,
+      "month_offset": 11,
+      "active_users": 2,
+      "retention_pct": 0.75,
+      "period_margin_per_user": 0.42,
+      "cumulative_ltv_margin_per_user": 115.44
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 0,
+      "active_users": 283,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 67.68,
+      "cumulative_ltv_margin_per_user": 67.68
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 1,
+      "active_users": 33,
+      "retention_pct": 11.66,
+      "period_margin_per_user": 8.47,
+      "cumulative_ltv_margin_per_user": 76.15
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 2,
+      "active_users": 42,
+      "retention_pct": 14.84,
+      "period_margin_per_user": 8.01,
+      "cumulative_ltv_margin_per_user": 84.16
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 3,
+      "active_users": 25,
+      "retention_pct": 8.83,
+      "period_margin_per_user": 5.38,
+      "cumulative_ltv_margin_per_user": 89.54
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 4,
+      "active_users": 17,
+      "retention_pct": 6.01,
+      "period_margin_per_user": 4.22,
+      "cumulative_ltv_margin_per_user": 93.76
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 5,
+      "active_users": 15,
+      "retention_pct": 5.3,
+      "period_margin_per_user": 4.26,
+      "cumulative_ltv_margin_per_user": 98.01
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 6,
+      "active_users": 14,
+      "retention_pct": 4.95,
+      "period_margin_per_user": 2.63,
+      "cumulative_ltv_margin_per_user": 100.64
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 7,
+      "active_users": 14,
+      "retention_pct": 4.95,
+      "period_margin_per_user": 3.85,
+      "cumulative_ltv_margin_per_user": 104.49
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 8,
+      "active_users": 14,
+      "retention_pct": 4.95,
+      "period_margin_per_user": 3.18,
+      "cumulative_ltv_margin_per_user": 107.67
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 9,
+      "active_users": 6,
+      "retention_pct": 2.12,
+      "period_margin_per_user": 1.47,
+      "cumulative_ltv_margin_per_user": 109.14
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 10,
+      "active_users": 8,
+      "retention_pct": 2.83,
+      "period_margin_per_user": 2.08,
+      "cumulative_ltv_margin_per_user": 111.22
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 11,
+      "active_users": 3,
+      "retention_pct": 1.06,
+      "period_margin_per_user": 0.56,
+      "cumulative_ltv_margin_per_user": 111.78
+    },
+    {
+      "cohort_month": "2023-11-01",
+      "cohort_users": 283,
+      "month_offset": 12,
+      "active_users": 1,
+      "retention_pct": 0.35,
+      "period_margin_per_user": 0.23,
+      "cumulative_ltv_margin_per_user": 112.01
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 0,
+      "active_users": 327,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 68.61,
+      "cumulative_ltv_margin_per_user": 68.61
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 1,
+      "active_users": 29,
+      "retention_pct": 8.87,
+      "period_margin_per_user": 6.13,
+      "cumulative_ltv_margin_per_user": 74.74
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 2,
+      "active_users": 52,
+      "retention_pct": 15.9,
+      "period_margin_per_user": 8.66,
+      "cumulative_ltv_margin_per_user": 83.4
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 3,
+      "active_users": 49,
+      "retention_pct": 14.98,
+      "period_margin_per_user": 11.23,
+      "cumulative_ltv_margin_per_user": 94.62
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 4,
+      "active_users": 29,
+      "retention_pct": 8.87,
+      "period_margin_per_user": 5.78,
+      "cumulative_ltv_margin_per_user": 100.41
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 5,
+      "active_users": 25,
+      "retention_pct": 7.65,
+      "period_margin_per_user": 4.94,
+      "cumulative_ltv_margin_per_user": 105.35
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 6,
+      "active_users": 19,
+      "retention_pct": 5.81,
+      "period_margin_per_user": 3.67,
+      "cumulative_ltv_margin_per_user": 109.01
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 7,
+      "active_users": 16,
+      "retention_pct": 4.89,
+      "period_margin_per_user": 2.56,
+      "cumulative_ltv_margin_per_user": 111.57
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 8,
+      "active_users": 10,
+      "retention_pct": 3.06,
+      "period_margin_per_user": 1.74,
+      "cumulative_ltv_margin_per_user": 113.31
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 9,
+      "active_users": 8,
+      "retention_pct": 2.45,
+      "period_margin_per_user": 2.08,
+      "cumulative_ltv_margin_per_user": 115.39
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 10,
+      "active_users": 4,
+      "retention_pct": 1.22,
+      "period_margin_per_user": 0.73,
+      "cumulative_ltv_margin_per_user": 116.12
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 11,
+      "active_users": 2,
+      "retention_pct": 0.61,
+      "period_margin_per_user": 0.29,
+      "cumulative_ltv_margin_per_user": 116.41
+    },
+    {
+      "cohort_month": "2023-12-01",
+      "cohort_users": 327,
+      "month_offset": 12,
+      "active_users": 4,
+      "retention_pct": 1.22,
+      "period_margin_per_user": 1.08,
+      "cumulative_ltv_margin_per_user": 117.49
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 0,
+      "active_users": 324,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 65.67,
+      "cumulative_ltv_margin_per_user": 65.67
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 1,
+      "active_users": 34,
+      "retention_pct": 10.49,
+      "period_margin_per_user": 7.92,
+      "cumulative_ltv_margin_per_user": 73.59
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 2,
+      "active_users": 55,
+      "retention_pct": 16.98,
+      "period_margin_per_user": 11.85,
+      "cumulative_ltv_margin_per_user": 85.44
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 3,
+      "active_users": 38,
+      "retention_pct": 11.73,
+      "period_margin_per_user": 8.06,
+      "cumulative_ltv_margin_per_user": 93.51
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 4,
+      "active_users": 32,
+      "retention_pct": 9.88,
+      "period_margin_per_user": 4.48,
+      "cumulative_ltv_margin_per_user": 97.98
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 5,
+      "active_users": 23,
+      "retention_pct": 7.1,
+      "period_margin_per_user": 4.11,
+      "cumulative_ltv_margin_per_user": 102.09
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 6,
+      "active_users": 12,
+      "retention_pct": 3.7,
+      "period_margin_per_user": 2.13,
+      "cumulative_ltv_margin_per_user": 104.22
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 7,
+      "active_users": 13,
+      "retention_pct": 4.01,
+      "period_margin_per_user": 2.47,
+      "cumulative_ltv_margin_per_user": 106.7
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 8,
+      "active_users": 14,
+      "retention_pct": 4.32,
+      "period_margin_per_user": 3.04,
+      "cumulative_ltv_margin_per_user": 109.74
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 9,
+      "active_users": 8,
+      "retention_pct": 2.47,
+      "period_margin_per_user": 2.54,
+      "cumulative_ltv_margin_per_user": 112.27
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 10,
+      "active_users": 8,
+      "retention_pct": 2.47,
+      "period_margin_per_user": 1.52,
+      "cumulative_ltv_margin_per_user": 113.8
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 11,
+      "active_users": 2,
+      "retention_pct": 0.62,
+      "period_margin_per_user": 0.38,
+      "cumulative_ltv_margin_per_user": 114.17
+    },
+    {
+      "cohort_month": "2024-01-01",
+      "cohort_users": 324,
+      "month_offset": 12,
+      "active_users": 3,
+      "retention_pct": 0.93,
+      "period_margin_per_user": 0.42,
+      "cumulative_ltv_margin_per_user": 114.6
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 0,
+      "active_users": 304,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 63.36,
+      "cumulative_ltv_margin_per_user": 63.36
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 1,
+      "active_users": 31,
+      "retention_pct": 10.2,
+      "period_margin_per_user": 6.03,
+      "cumulative_ltv_margin_per_user": 69.39
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 2,
+      "active_users": 52,
+      "retention_pct": 17.11,
+      "period_margin_per_user": 12.54,
+      "cumulative_ltv_margin_per_user": 81.92
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 3,
+      "active_users": 42,
+      "retention_pct": 13.82,
+      "period_margin_per_user": 11.24,
+      "cumulative_ltv_margin_per_user": 93.17
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 4,
+      "active_users": 22,
+      "retention_pct": 7.24,
+      "period_margin_per_user": 5.01,
+      "cumulative_ltv_margin_per_user": 98.18
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 5,
+      "active_users": 25,
+      "retention_pct": 8.22,
+      "period_margin_per_user": 5.15,
+      "cumulative_ltv_margin_per_user": 103.32
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 6,
+      "active_users": 15,
+      "retention_pct": 4.93,
+      "period_margin_per_user": 3.62,
+      "cumulative_ltv_margin_per_user": 106.94
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 7,
+      "active_users": 6,
+      "retention_pct": 1.97,
+      "period_margin_per_user": 1.23,
+      "cumulative_ltv_margin_per_user": 108.17
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 8,
+      "active_users": 10,
+      "retention_pct": 3.29,
+      "period_margin_per_user": 3.18,
+      "cumulative_ltv_margin_per_user": 111.35
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 9,
+      "active_users": 12,
+      "retention_pct": 3.95,
+      "period_margin_per_user": 2.77,
+      "cumulative_ltv_margin_per_user": 114.12
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 10,
+      "active_users": 7,
+      "retention_pct": 2.3,
+      "period_margin_per_user": 2.63,
+      "cumulative_ltv_margin_per_user": 116.75
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 11,
+      "active_users": 4,
+      "retention_pct": 1.32,
+      "period_margin_per_user": 1.0,
+      "cumulative_ltv_margin_per_user": 117.75
+    },
+    {
+      "cohort_month": "2024-02-01",
+      "cohort_users": 304,
+      "month_offset": 12,
+      "active_users": 2,
+      "retention_pct": 0.66,
+      "period_margin_per_user": 0.66,
+      "cumulative_ltv_margin_per_user": 118.41
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 0,
+      "active_users": 331,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 67.04,
+      "cumulative_ltv_margin_per_user": 67.04
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 1,
+      "active_users": 41,
+      "retention_pct": 12.39,
+      "period_margin_per_user": 8.84,
+      "cumulative_ltv_margin_per_user": 75.88
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 2,
+      "active_users": 52,
+      "retention_pct": 15.71,
+      "period_margin_per_user": 9.36,
+      "cumulative_ltv_margin_per_user": 85.24
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 3,
+      "active_users": 45,
+      "retention_pct": 13.6,
+      "period_margin_per_user": 9.3,
+      "cumulative_ltv_margin_per_user": 94.54
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 4,
+      "active_users": 24,
+      "retention_pct": 7.25,
+      "period_margin_per_user": 4.69,
+      "cumulative_ltv_margin_per_user": 99.23
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 5,
+      "active_users": 22,
+      "retention_pct": 6.65,
+      "period_margin_per_user": 3.76,
+      "cumulative_ltv_margin_per_user": 102.99
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 6,
+      "active_users": 16,
+      "retention_pct": 4.83,
+      "period_margin_per_user": 3.25,
+      "cumulative_ltv_margin_per_user": 106.25
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 7,
+      "active_users": 15,
+      "retention_pct": 4.53,
+      "period_margin_per_user": 2.98,
+      "cumulative_ltv_margin_per_user": 109.23
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 8,
+      "active_users": 11,
+      "retention_pct": 3.32,
+      "period_margin_per_user": 2.03,
+      "cumulative_ltv_margin_per_user": 111.26
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 9,
+      "active_users": 8,
+      "retention_pct": 2.42,
+      "period_margin_per_user": 1.57,
+      "cumulative_ltv_margin_per_user": 112.83
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 10,
+      "active_users": 6,
+      "retention_pct": 1.81,
+      "period_margin_per_user": 1.36,
+      "cumulative_ltv_margin_per_user": 114.18
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 11,
+      "active_users": 5,
+      "retention_pct": 1.51,
+      "period_margin_per_user": 1.19,
+      "cumulative_ltv_margin_per_user": 115.37
+    },
+    {
+      "cohort_month": "2024-03-01",
+      "cohort_users": 331,
+      "month_offset": 12,
+      "active_users": 1,
+      "retention_pct": 0.3,
+      "period_margin_per_user": 0.45,
+      "cumulative_ltv_margin_per_user": 115.82
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 0,
+      "active_users": 336,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 64.13,
+      "cumulative_ltv_margin_per_user": 64.13
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 1,
+      "active_users": 50,
+      "retention_pct": 14.88,
+      "period_margin_per_user": 9.88,
+      "cumulative_ltv_margin_per_user": 74.0
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 2,
+      "active_users": 53,
+      "retention_pct": 15.77,
+      "period_margin_per_user": 10.77,
+      "cumulative_ltv_margin_per_user": 84.77
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 3,
+      "active_users": 44,
+      "retention_pct": 13.1,
+      "period_margin_per_user": 8.76,
+      "cumulative_ltv_margin_per_user": 93.53
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 4,
+      "active_users": 24,
+      "retention_pct": 7.14,
+      "period_margin_per_user": 3.34,
+      "cumulative_ltv_margin_per_user": 96.87
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 5,
+      "active_users": 15,
+      "retention_pct": 4.46,
+      "period_margin_per_user": 2.67,
+      "cumulative_ltv_margin_per_user": 99.54
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 6,
+      "active_users": 16,
+      "retention_pct": 4.76,
+      "period_margin_per_user": 4.72,
+      "cumulative_ltv_margin_per_user": 104.26
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 7,
+      "active_users": 12,
+      "retention_pct": 3.57,
+      "period_margin_per_user": 2.44,
+      "cumulative_ltv_margin_per_user": 106.7
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 8,
+      "active_users": 11,
+      "retention_pct": 3.27,
+      "period_margin_per_user": 2.69,
+      "cumulative_ltv_margin_per_user": 109.39
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 9,
+      "active_users": 5,
+      "retention_pct": 1.49,
+      "period_margin_per_user": 0.82,
+      "cumulative_ltv_margin_per_user": 110.21
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 10,
+      "active_users": 6,
+      "retention_pct": 1.79,
+      "period_margin_per_user": 0.62,
+      "cumulative_ltv_margin_per_user": 110.83
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 11,
+      "active_users": 1,
+      "retention_pct": 0.3,
+      "period_margin_per_user": 0.2,
+      "cumulative_ltv_margin_per_user": 111.03
+    },
+    {
+      "cohort_month": "2024-04-01",
+      "cohort_users": 336,
+      "month_offset": 12,
+      "active_users": 1,
+      "retention_pct": 0.3,
+      "period_margin_per_user": 0.12,
+      "cumulative_ltv_margin_per_user": 111.15
+    },
+    {
+      "cohort_month": "2024-05-01",
+      "cohort_users": 305,
+      "month_offset": 0,
+      "active_users": 305,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 64.84,
+      "cumulative_ltv_margin_per_user": 64.84
+    },
+    {
+      "cohort_month": "2024-05-01",
+      "cohort_users": 305,
+      "month_offset": 1,
+      "active_users": 35,
+      "retention_pct": 11.48,
+      "period_margin_per_user": 7.58,
+      "cumulative_ltv_margin_per_user": 72.41
+    },
+    {
+      "cohort_month": "2024-05-01",
+      "cohort_users": 305,
+      "month_offset": 2,
+      "active_users": 50,
+      "retention_pct": 16.39,
+      "period_margin_per_user": 11.21,
+      "cumulative_ltv_margin_per_user": 83.62
+    },
+    {
+      "cohort_month": "2024-05-01",
+      "cohort_users": 305,
+      "month_offset": 3,
+      "active_users": 35,
+      "retention_pct": 11.48,
+      "period_margin_per_user": 8.14,
+      "cumulative_ltv_margin_per_user": 91.76
+    },
+    {
+      "cohort_month": "2024-05-01",
+      "cohort_users": 305,
+      "month_offset": 4,
+      "active_users": 25,
+      "retention_pct": 8.2,
+      "period_margin_per_user": 5.75,
+      "cumulative_ltv_margin_per_user": 97.51
+    },
+    {
+      "cohort_month": "2024-05-01",
+      "cohort_users": 305,
+      "month_offset": 5,
+      "active_users": 16,
+      "retention_pct": 5.25,
+      "period_margin_per_user": 2.76,
+      "cumulative_ltv_margin_per_user": 100.27
+    },
+    {
+      "cohort_month": "2024-05-01",
+      "cohort_users": 305,
+      "month_offset": 6,
+      "active_users": 9,
+      "retention_pct": 2.95,
+      "period_margin_per_user": 1.68,
+      "cumulative_ltv_margin_per_user": 101.95
+    },
+    {
+      "cohort_month": "2024-05-01",
+      "cohort_users": 305,
+      "month_offset": 7,
+      "active_users": 4,
+      "retention_pct": 1.31,
+      "period_margin_per_user": 0.84,
+      "cumulative_ltv_margin_per_user": 102.78
+    },
+    {
+      "cohort_month": "2024-05-01",
+      "cohort_users": 305,
+      "month_offset": 8,
+      "active_users": 5,
+      "retention_pct": 1.64,
+      "period_margin_per_user": 1.34,
+      "cumulative_ltv_margin_per_user": 104.12
+    },
+    {
+      "cohort_month": "2024-05-01",
+      "cohort_users": 305,
+      "month_offset": 9,
+      "active_users": 3,
+      "retention_pct": 0.98,
+      "period_margin_per_user": 0.72,
+      "cumulative_ltv_margin_per_user": 104.84
+    },
+    {
+      "cohort_month": "2024-05-01",
+      "cohort_users": 305,
+      "month_offset": 12,
+      "active_users": 1,
+      "retention_pct": 0.33,
+      "period_margin_per_user": 0.3,
+      "cumulative_ltv_margin_per_user": 105.15
+    },
+    {
+      "cohort_month": "2024-06-01",
+      "cohort_users": 251,
+      "month_offset": 0,
+      "active_users": 251,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 68.15,
+      "cumulative_ltv_margin_per_user": 68.15
+    },
+    {
+      "cohort_month": "2024-06-01",
+      "cohort_users": 251,
+      "month_offset": 1,
+      "active_users": 28,
+      "retention_pct": 11.16,
+      "period_margin_per_user": 7.16,
+      "cumulative_ltv_margin_per_user": 75.31
+    },
+    {
+      "cohort_month": "2024-06-01",
+      "cohort_users": 251,
+      "month_offset": 2,
+      "active_users": 42,
+      "retention_pct": 16.73,
+      "period_margin_per_user": 9.64,
+      "cumulative_ltv_margin_per_user": 84.95
+    },
+    {
+      "cohort_month": "2024-06-01",
+      "cohort_users": 251,
+      "month_offset": 3,
+      "active_users": 26,
+      "retention_pct": 10.36,
+      "period_margin_per_user": 6.47,
+      "cumulative_ltv_margin_per_user": 91.42
+    },
+    {
+      "cohort_month": "2024-06-01",
+      "cohort_users": 251,
+      "month_offset": 4,
+      "active_users": 17,
+      "retention_pct": 6.77,
+      "period_margin_per_user": 3.9,
+      "cumulative_ltv_margin_per_user": 95.32
+    },
+    {
+      "cohort_month": "2024-06-01",
+      "cohort_users": 251,
+      "month_offset": 5,
+      "active_users": 14,
+      "retention_pct": 5.58,
+      "period_margin_per_user": 4.65,
+      "cumulative_ltv_margin_per_user": 99.97
+    },
+    {
+      "cohort_month": "2024-06-01",
+      "cohort_users": 251,
+      "month_offset": 6,
+      "active_users": 6,
+      "retention_pct": 2.39,
+      "period_margin_per_user": 1.28,
+      "cumulative_ltv_margin_per_user": 101.25
+    },
+    {
+      "cohort_month": "2024-06-01",
+      "cohort_users": 251,
+      "month_offset": 7,
+      "active_users": 5,
+      "retention_pct": 1.99,
+      "period_margin_per_user": 1.03,
+      "cumulative_ltv_margin_per_user": 102.29
+    },
+    {
+      "cohort_month": "2024-06-01",
+      "cohort_users": 251,
+      "month_offset": 8,
+      "active_users": 3,
+      "retention_pct": 1.2,
+      "period_margin_per_user": 0.61,
+      "cumulative_ltv_margin_per_user": 102.9
+    },
+    {
+      "cohort_month": "2024-06-01",
+      "cohort_users": 251,
+      "month_offset": 9,
+      "active_users": 1,
+      "retention_pct": 0.4,
+      "period_margin_per_user": 0.38,
+      "cumulative_ltv_margin_per_user": 103.28
+    },
+    {
+      "cohort_month": "2024-06-01",
+      "cohort_users": 251,
+      "month_offset": 11,
+      "active_users": 1,
+      "retention_pct": 0.4,
+      "period_margin_per_user": 0.12,
+      "cumulative_ltv_margin_per_user": 103.4
+    },
+    {
+      "cohort_month": "2024-07-01",
+      "cohort_users": 235,
+      "month_offset": 0,
+      "active_users": 235,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 65.94,
+      "cumulative_ltv_margin_per_user": 65.94
+    },
+    {
+      "cohort_month": "2024-07-01",
+      "cohort_users": 235,
+      "month_offset": 1,
+      "active_users": 23,
+      "retention_pct": 9.79,
+      "period_margin_per_user": 7.75,
+      "cumulative_ltv_margin_per_user": 73.69
+    },
+    {
+      "cohort_month": "2024-07-01",
+      "cohort_users": 235,
+      "month_offset": 2,
+      "active_users": 28,
+      "retention_pct": 11.91,
+      "period_margin_per_user": 5.98,
+      "cumulative_ltv_margin_per_user": 79.67
+    },
+    {
+      "cohort_month": "2024-07-01",
+      "cohort_users": 235,
+      "month_offset": 3,
+      "active_users": 31,
+      "retention_pct": 13.19,
+      "period_margin_per_user": 9.16,
+      "cumulative_ltv_margin_per_user": 88.83
+    },
+    {
+      "cohort_month": "2024-07-01",
+      "cohort_users": 235,
+      "month_offset": 4,
+      "active_users": 15,
+      "retention_pct": 6.38,
+      "period_margin_per_user": 5.33,
+      "cumulative_ltv_margin_per_user": 94.16
+    },
+    {
+      "cohort_month": "2024-07-01",
+      "cohort_users": 235,
+      "month_offset": 5,
+      "active_users": 12,
+      "retention_pct": 5.11,
+      "period_margin_per_user": 3.16,
+      "cumulative_ltv_margin_per_user": 97.32
+    },
+    {
+      "cohort_month": "2024-07-01",
+      "cohort_users": 235,
+      "month_offset": 6,
+      "active_users": 11,
+      "retention_pct": 4.68,
+      "period_margin_per_user": 3.11,
+      "cumulative_ltv_margin_per_user": 100.43
+    },
+    {
+      "cohort_month": "2024-07-01",
+      "cohort_users": 235,
+      "month_offset": 7,
+      "active_users": 6,
+      "retention_pct": 2.55,
+      "period_margin_per_user": 1.79,
+      "cumulative_ltv_margin_per_user": 102.22
+    },
+    {
+      "cohort_month": "2024-07-01",
+      "cohort_users": 235,
+      "month_offset": 8,
+      "active_users": 6,
+      "retention_pct": 2.55,
+      "period_margin_per_user": 0.95,
+      "cumulative_ltv_margin_per_user": 103.16
+    },
+    {
+      "cohort_month": "2024-07-01",
+      "cohort_users": 235,
+      "month_offset": 9,
+      "active_users": 3,
+      "retention_pct": 1.28,
+      "period_margin_per_user": 0.71,
+      "cumulative_ltv_margin_per_user": 103.87
+    },
+    {
+      "cohort_month": "2024-07-01",
+      "cohort_users": 235,
+      "month_offset": 10,
+      "active_users": 1,
+      "retention_pct": 0.43,
+      "period_margin_per_user": 1.03,
+      "cumulative_ltv_margin_per_user": 104.9
+    },
+    {
+      "cohort_month": "2024-07-01",
+      "cohort_users": 235,
+      "month_offset": 11,
+      "active_users": 2,
+      "retention_pct": 0.85,
+      "period_margin_per_user": 0.74,
+      "cumulative_ltv_margin_per_user": 105.64
+    },
+    {
+      "cohort_month": "2024-08-01",
+      "cohort_users": 201,
+      "month_offset": 0,
+      "active_users": 201,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 66.29,
+      "cumulative_ltv_margin_per_user": 66.29
+    },
+    {
+      "cohort_month": "2024-08-01",
+      "cohort_users": 201,
+      "month_offset": 1,
+      "active_users": 26,
+      "retention_pct": 12.94,
+      "period_margin_per_user": 8.78,
+      "cumulative_ltv_margin_per_user": 75.07
+    },
+    {
+      "cohort_month": "2024-08-01",
+      "cohort_users": 201,
+      "month_offset": 2,
+      "active_users": 42,
+      "retention_pct": 20.9,
+      "period_margin_per_user": 11.63,
+      "cumulative_ltv_margin_per_user": 86.71
+    },
+    {
+      "cohort_month": "2024-08-01",
+      "cohort_users": 201,
+      "month_offset": 3,
+      "active_users": 30,
+      "retention_pct": 14.93,
+      "period_margin_per_user": 9.6,
+      "cumulative_ltv_margin_per_user": 96.3
+    },
+    {
+      "cohort_month": "2024-08-01",
+      "cohort_users": 201,
+      "month_offset": 4,
+      "active_users": 16,
+      "retention_pct": 7.96,
+      "period_margin_per_user": 5.36,
+      "cumulative_ltv_margin_per_user": 101.67
+    },
+    {
+      "cohort_month": "2024-08-01",
+      "cohort_users": 201,
+      "month_offset": 5,
+      "active_users": 14,
+      "retention_pct": 6.97,
+      "period_margin_per_user": 4.25,
+      "cumulative_ltv_margin_per_user": 105.92
+    },
+    {
+      "cohort_month": "2024-08-01",
+      "cohort_users": 201,
+      "month_offset": 6,
+      "active_users": 6,
+      "retention_pct": 2.99,
+      "period_margin_per_user": 1.55,
+      "cumulative_ltv_margin_per_user": 107.47
+    },
+    {
+      "cohort_month": "2024-08-01",
+      "cohort_users": 201,
+      "month_offset": 7,
+      "active_users": 4,
+      "retention_pct": 1.99,
+      "period_margin_per_user": 1.01,
+      "cumulative_ltv_margin_per_user": 108.48
+    },
+    {
+      "cohort_month": "2024-08-01",
+      "cohort_users": 201,
+      "month_offset": 8,
+      "active_users": 2,
+      "retention_pct": 1.0,
+      "period_margin_per_user": 0.39,
+      "cumulative_ltv_margin_per_user": 108.88
+    },
+    {
+      "cohort_month": "2024-08-01",
+      "cohort_users": 201,
+      "month_offset": 9,
+      "active_users": 3,
+      "retention_pct": 1.49,
+      "period_margin_per_user": 0.93,
+      "cumulative_ltv_margin_per_user": 109.81
+    },
+    {
+      "cohort_month": "2024-09-01",
+      "cohort_users": 179,
+      "month_offset": 0,
+      "active_users": 179,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 62.18,
+      "cumulative_ltv_margin_per_user": 62.18
+    },
+    {
+      "cohort_month": "2024-09-01",
+      "cohort_users": 179,
+      "month_offset": 1,
+      "active_users": 26,
+      "retention_pct": 14.53,
+      "period_margin_per_user": 11.05,
+      "cumulative_ltv_margin_per_user": 73.23
+    },
+    {
+      "cohort_month": "2024-09-01",
+      "cohort_users": 179,
+      "month_offset": 2,
+      "active_users": 23,
+      "retention_pct": 12.85,
+      "period_margin_per_user": 8.51,
+      "cumulative_ltv_margin_per_user": 81.74
+    },
+    {
+      "cohort_month": "2024-09-01",
+      "cohort_users": 179,
+      "month_offset": 3,
+      "active_users": 15,
+      "retention_pct": 8.38,
+      "period_margin_per_user": 4.79,
+      "cumulative_ltv_margin_per_user": 86.52
+    },
+    {
+      "cohort_month": "2024-09-01",
+      "cohort_users": 179,
+      "month_offset": 4,
+      "active_users": 10,
+      "retention_pct": 5.59,
+      "period_margin_per_user": 4.86,
+      "cumulative_ltv_margin_per_user": 91.39
+    },
+    {
+      "cohort_month": "2024-09-01",
+      "cohort_users": 179,
+      "month_offset": 5,
+      "active_users": 8,
+      "retention_pct": 4.47,
+      "period_margin_per_user": 2.77,
+      "cumulative_ltv_margin_per_user": 94.15
+    },
+    {
+      "cohort_month": "2024-09-01",
+      "cohort_users": 179,
+      "month_offset": 6,
+      "active_users": 6,
+      "retention_pct": 3.35,
+      "period_margin_per_user": 1.72,
+      "cumulative_ltv_margin_per_user": 95.87
+    },
+    {
+      "cohort_month": "2024-09-01",
+      "cohort_users": 179,
+      "month_offset": 7,
+      "active_users": 2,
+      "retention_pct": 1.12,
+      "period_margin_per_user": 1.69,
+      "cumulative_ltv_margin_per_user": 97.56
+    },
+    {
+      "cohort_month": "2024-09-01",
+      "cohort_users": 179,
+      "month_offset": 8,
+      "active_users": 2,
+      "retention_pct": 1.12,
+      "period_margin_per_user": 0.54,
+      "cumulative_ltv_margin_per_user": 98.1
+    },
+    {
+      "cohort_month": "2024-09-01",
+      "cohort_users": 179,
+      "month_offset": 9,
+      "active_users": 1,
+      "retention_pct": 0.56,
+      "period_margin_per_user": 0.31,
+      "cumulative_ltv_margin_per_user": 98.41
+    },
+    {
+      "cohort_month": "2024-10-01",
+      "cohort_users": 140,
+      "month_offset": 0,
+      "active_users": 140,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 66.45,
+      "cumulative_ltv_margin_per_user": 66.45
+    },
+    {
+      "cohort_month": "2024-10-01",
+      "cohort_users": 140,
+      "month_offset": 1,
+      "active_users": 10,
+      "retention_pct": 7.14,
+      "period_margin_per_user": 4.96,
+      "cumulative_ltv_margin_per_user": 71.41
+    },
+    {
+      "cohort_month": "2024-10-01",
+      "cohort_users": 140,
+      "month_offset": 2,
+      "active_users": 24,
+      "retention_pct": 17.14,
+      "period_margin_per_user": 9.14,
+      "cumulative_ltv_margin_per_user": 80.55
+    },
+    {
+      "cohort_month": "2024-10-01",
+      "cohort_users": 140,
+      "month_offset": 3,
+      "active_users": 12,
+      "retention_pct": 8.57,
+      "period_margin_per_user": 5.15,
+      "cumulative_ltv_margin_per_user": 85.7
+    },
+    {
+      "cohort_month": "2024-10-01",
+      "cohort_users": 140,
+      "month_offset": 4,
+      "active_users": 5,
+      "retention_pct": 3.57,
+      "period_margin_per_user": 1.77,
+      "cumulative_ltv_margin_per_user": 87.47
+    },
+    {
+      "cohort_month": "2024-10-01",
+      "cohort_users": 140,
+      "month_offset": 5,
+      "active_users": 4,
+      "retention_pct": 2.86,
+      "period_margin_per_user": 2.03,
+      "cumulative_ltv_margin_per_user": 89.5
+    },
+    {
+      "cohort_month": "2024-10-01",
+      "cohort_users": 140,
+      "month_offset": 6,
+      "active_users": 1,
+      "retention_pct": 0.71,
+      "period_margin_per_user": 0.5,
+      "cumulative_ltv_margin_per_user": 90.0
+    },
+    {
+      "cohort_month": "2024-10-01",
+      "cohort_users": 140,
+      "month_offset": 7,
+      "active_users": 1,
+      "retention_pct": 0.71,
+      "period_margin_per_user": 0.46,
+      "cumulative_ltv_margin_per_user": 90.46
+    },
+    {
+      "cohort_month": "2024-10-01",
+      "cohort_users": 140,
+      "month_offset": 8,
+      "active_users": 1,
+      "retention_pct": 0.71,
+      "period_margin_per_user": 0.28,
+      "cumulative_ltv_margin_per_user": 90.74
+    },
+    {
+      "cohort_month": "2024-11-01",
+      "cohort_users": 116,
+      "month_offset": 0,
+      "active_users": 116,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 66.06,
+      "cumulative_ltv_margin_per_user": 66.06
+    },
+    {
+      "cohort_month": "2024-11-01",
+      "cohort_users": 116,
+      "month_offset": 1,
+      "active_users": 11,
+      "retention_pct": 9.48,
+      "period_margin_per_user": 7.08,
+      "cumulative_ltv_margin_per_user": 73.14
+    },
+    {
+      "cohort_month": "2024-11-01",
+      "cohort_users": 116,
+      "month_offset": 2,
+      "active_users": 9,
+      "retention_pct": 7.76,
+      "period_margin_per_user": 4.34,
+      "cumulative_ltv_margin_per_user": 77.48
+    },
+    {
+      "cohort_month": "2024-11-01",
+      "cohort_users": 116,
+      "month_offset": 3,
+      "active_users": 11,
+      "retention_pct": 9.48,
+      "period_margin_per_user": 7.15,
+      "cumulative_ltv_margin_per_user": 84.63
+    },
+    {
+      "cohort_month": "2024-11-01",
+      "cohort_users": 116,
+      "month_offset": 4,
+      "active_users": 5,
+      "retention_pct": 4.31,
+      "period_margin_per_user": 1.74,
+      "cumulative_ltv_margin_per_user": 86.37
+    },
+    {
+      "cohort_month": "2024-11-01",
+      "cohort_users": 116,
+      "month_offset": 5,
+      "active_users": 2,
+      "retention_pct": 1.72,
+      "period_margin_per_user": 1.56,
+      "cumulative_ltv_margin_per_user": 87.94
+    },
+    {
+      "cohort_month": "2024-11-01",
+      "cohort_users": 116,
+      "month_offset": 6,
+      "active_users": 2,
+      "retention_pct": 1.72,
+      "period_margin_per_user": 1.09,
+      "cumulative_ltv_margin_per_user": 89.02
+    },
+    {
+      "cohort_month": "2024-12-01",
+      "cohort_users": 94,
+      "month_offset": 0,
+      "active_users": 94,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 62.6,
+      "cumulative_ltv_margin_per_user": 62.6
+    },
+    {
+      "cohort_month": "2024-12-01",
+      "cohort_users": 94,
+      "month_offset": 1,
+      "active_users": 10,
+      "retention_pct": 10.64,
+      "period_margin_per_user": 8.15,
+      "cumulative_ltv_margin_per_user": 70.75
+    },
+    {
+      "cohort_month": "2024-12-01",
+      "cohort_users": 94,
+      "month_offset": 2,
+      "active_users": 8,
+      "retention_pct": 8.51,
+      "period_margin_per_user": 6.39,
+      "cumulative_ltv_margin_per_user": 77.14
+    },
+    {
+      "cohort_month": "2024-12-01",
+      "cohort_users": 94,
+      "month_offset": 3,
+      "active_users": 8,
+      "retention_pct": 8.51,
+      "period_margin_per_user": 7.82,
+      "cumulative_ltv_margin_per_user": 84.96
+    },
+    {
+      "cohort_month": "2024-12-01",
+      "cohort_users": 94,
+      "month_offset": 4,
+      "active_users": 3,
+      "retention_pct": 3.19,
+      "period_margin_per_user": 1.63,
+      "cumulative_ltv_margin_per_user": 86.59
+    },
+    {
+      "cohort_month": "2024-12-01",
+      "cohort_users": 94,
+      "month_offset": 5,
+      "active_users": 2,
+      "retention_pct": 2.13,
+      "period_margin_per_user": 1.41,
+      "cumulative_ltv_margin_per_user": 88.0
+    },
+    {
+      "cohort_month": "2024-12-01",
+      "cohort_users": 94,
+      "month_offset": 6,
+      "active_users": 1,
+      "retention_pct": 1.06,
+      "period_margin_per_user": 1.1,
+      "cumulative_ltv_margin_per_user": 89.1
+    },
+    {
+      "cohort_month": "2025-01-01",
+      "cohort_users": 68,
+      "month_offset": 0,
+      "active_users": 68,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 70.0,
+      "cumulative_ltv_margin_per_user": 70.0
+    },
+    {
+      "cohort_month": "2025-01-01",
+      "cohort_users": 68,
+      "month_offset": 1,
+      "active_users": 6,
+      "retention_pct": 8.82,
+      "period_margin_per_user": 5.02,
+      "cumulative_ltv_margin_per_user": 75.02
+    },
+    {
+      "cohort_month": "2025-01-01",
+      "cohort_users": 68,
+      "month_offset": 2,
+      "active_users": 10,
+      "retention_pct": 14.71,
+      "period_margin_per_user": 10.19,
+      "cumulative_ltv_margin_per_user": 85.21
+    },
+    {
+      "cohort_month": "2025-01-01",
+      "cohort_users": 68,
+      "month_offset": 3,
+      "active_users": 8,
+      "retention_pct": 11.76,
+      "period_margin_per_user": 11.21,
+      "cumulative_ltv_margin_per_user": 96.42
+    },
+    {
+      "cohort_month": "2025-01-01",
+      "cohort_users": 68,
+      "month_offset": 4,
+      "active_users": 3,
+      "retention_pct": 4.41,
+      "period_margin_per_user": 1.67,
+      "cumulative_ltv_margin_per_user": 98.09
+    },
+    {
+      "cohort_month": "2025-01-01",
+      "cohort_users": 68,
+      "month_offset": 5,
+      "active_users": 3,
+      "retention_pct": 4.41,
+      "period_margin_per_user": 3.38,
+      "cumulative_ltv_margin_per_user": 101.46
+    },
+    {
+      "cohort_month": "2025-02-01",
+      "cohort_users": 41,
+      "month_offset": 0,
+      "active_users": 41,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 78.03,
+      "cumulative_ltv_margin_per_user": 78.03
+    },
+    {
+      "cohort_month": "2025-02-01",
+      "cohort_users": 41,
+      "month_offset": 1,
+      "active_users": 2,
+      "retention_pct": 4.88,
+      "period_margin_per_user": 3.32,
+      "cumulative_ltv_margin_per_user": 81.36
+    },
+    {
+      "cohort_month": "2025-02-01",
+      "cohort_users": 41,
+      "month_offset": 2,
+      "active_users": 7,
+      "retention_pct": 17.07,
+      "period_margin_per_user": 12.03,
+      "cumulative_ltv_margin_per_user": 93.39
+    },
+    {
+      "cohort_month": "2025-02-01",
+      "cohort_users": 41,
+      "month_offset": 3,
+      "active_users": 1,
+      "retention_pct": 2.44,
+      "period_margin_per_user": 2.82,
+      "cumulative_ltv_margin_per_user": 96.21
+    },
+    {
+      "cohort_month": "2025-02-01",
+      "cohort_users": 41,
+      "month_offset": 4,
+      "active_users": 2,
+      "retention_pct": 4.88,
+      "period_margin_per_user": 6.48,
+      "cumulative_ltv_margin_per_user": 102.69
+    },
+    {
+      "cohort_month": "2025-03-01",
+      "cohort_users": 28,
+      "month_offset": 0,
+      "active_users": 28,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 69.37,
+      "cumulative_ltv_margin_per_user": 69.37
+    },
+    {
+      "cohort_month": "2025-03-01",
+      "cohort_users": 28,
+      "month_offset": 1,
+      "active_users": 3,
+      "retention_pct": 10.71,
+      "period_margin_per_user": 8.23,
+      "cumulative_ltv_margin_per_user": 77.6
+    },
+    {
+      "cohort_month": "2025-03-01",
+      "cohort_users": 28,
+      "month_offset": 2,
+      "active_users": 7,
+      "retention_pct": 25.0,
+      "period_margin_per_user": 16.92,
+      "cumulative_ltv_margin_per_user": 94.52
+    },
+    {
+      "cohort_month": "2025-03-01",
+      "cohort_users": 28,
+      "month_offset": 3,
+      "active_users": 3,
+      "retention_pct": 10.71,
+      "period_margin_per_user": 8.46,
+      "cumulative_ltv_margin_per_user": 102.98
+    },
+    {
+      "cohort_month": "2025-04-01",
+      "cohort_users": 8,
+      "month_offset": 0,
+      "active_users": 8,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 96.38,
+      "cumulative_ltv_margin_per_user": 96.38
+    },
+    {
+      "cohort_month": "2025-04-01",
+      "cohort_users": 8,
+      "month_offset": 2,
+      "active_users": 2,
+      "retention_pct": 25.0,
+      "period_margin_per_user": 12.59,
+      "cumulative_ltv_margin_per_user": 108.97
+    },
+    {
+      "cohort_month": "2025-05-01",
+      "cohort_users": 3,
+      "month_offset": 0,
+      "active_users": 3,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 53.28,
+      "cumulative_ltv_margin_per_user": 53.28
+    },
+    {
+      "cohort_month": "2025-06-01",
+      "cohort_users": 1,
+      "month_offset": 0,
+      "active_users": 1,
+      "retention_pct": 100.0,
+      "period_margin_per_user": 67.28,
+      "cumulative_ltv_margin_per_user": 67.28
+    }
+  ]
+}

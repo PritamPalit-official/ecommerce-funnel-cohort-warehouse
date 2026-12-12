@@ -1,0 +1,11 @@
+device_type,traffic_source,total_sessions,home_sessions,product_sessions,cart_sessions,purchase_sessions,home_to_product_pct,product_to_cart_pct,cart_to_purchase_pct
+Desktop,Search,10101,10101.0,7909.0,3822.0,1982.0,78.3,48.32,51.86
+Desktop,Organic,8806,8806.0,6862.0,3442.0,1796.0,77.92,50.16,52.18
+Desktop,Email,6380,6380.0,4960.0,2830.0,1488.0,77.74,57.06,52.58
+Desktop,Facebook,3650,3650.0,2863.0,1402.0,721.0,78.44,48.97,51.43
+Desktop,Display,1797,1797.0,1403.0,694.0,301.0,78.07,49.47,43.37
+Mobile,Search,16229,16229.0,11726.0,4864.0,1610.0,72.25,41.48,33.1
+Mobile,Organic,14004,14004.0,10066.0,4234.0,1313.0,71.88,42.06,31.01
+Mobile,Email,10589,10589.0,7630.0,4262.0,1353.0,72.06,55.86,31.75
+Mobile,Facebook,5244,5244.0,3749.0,1624.0,501.0,71.49,43.32,30.85
+Mobile,Display,3162,3162.0,2293.0,964.0,231.0,72.52,42.04,23.96

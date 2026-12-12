@@ -1,0 +1,601 @@
+product_id,category,department,unit_cost,retail_price,distribution_center_id
+1,Sweaters,Women,21.57,45.49,3
+2,Accessories,Women,11.79,21.72,3
+3,Jeans,Women,24.14,58.13,7
+4,Dresses,Women,32.27,64.54,3
+5,Sweaters,Women,7.16,13.16,3
+6,Dresses,Women,10.65,18.8,3
+7,Sweaters,Women,22.62,41.28,3
+8,Accessories,Men,13.15,32.33,1
+9,Dresses,Men,17.81,38.12,5
+10,Jeans,Women,9.84,24.07,1
+11,Tops & Tees,Women,26.19,62.41,2
+12,Outerwear & Coats,Men,30.78,59.01,2
+13,Dresses,Men,21.08,39.9,3
+14,Active,Men,38.57,71.52,6
+15,Dresses,Women,27.66,49.76,5
+16,Outerwear & Coats,Men,12.78,23.98,7
+17,Tops & Tees,Women,25.65,47.13,3
+18,Active,Women,9.28,22.71,7
+19,Jeans,Women,27.58,62.37,1
+20,Outerwear & Coats,Women,19.16,37.43,4
+21,Accessories,Women,19.27,34.76,6
+22,Jeans,Women,10.61,26.46,4
+23,Tops & Tees,Men,37.13,75.37,7
+24,Outerwear & Coats,Women,18.44,35.34,3
+25,Jeans,Women,12.32,30.4,1
+26,Tops & Tees,Women,14.97,31.7,6
+27,Dresses,Women,28.94,51.56,1
+28,Outerwear & Coats,Women,24.5,47.04,6
+29,Jeans,Women,21.38,48.28,6
+30,Jeans,Women,26.99,48.76,6
+31,Active,Men,57.81,124.95,4
+32,Accessories,Men,17.03,30.77,7
+33,Outerwear & Coats,Women,13.17,29.03,2
+34,Tops & Tees,Men,12.45,24.59,4
+35,Tops & Tees,Men,25.45,53.99,1
+36,Tops & Tees,Men,32.18,71.59,6
+37,Outerwear & Coats,Men,20.22,36.14,5
+38,Jeans,Men,10.51,24.24,6
+39,Dresses,Men,10.15,24.45,6
+40,Tops & Tees,Men,25.4,55.03,3
+41,Tops & Tees,Women,30.64,57.9,1
+42,Outerwear & Coats,Women,28.29,51.87,7
+43,Accessories,Women,15.47,26.68,4
+44,Active,Women,19.82,43.71,1
+45,Tops & Tees,Women,19.42,41.02,7
+46,Outerwear & Coats,Women,18.42,43.39,7
+47,Sweaters,Men,31.28,62.13,4
+48,Accessories,Men,25.22,43.51,6
+49,Jeans,Men,29.41,55.89,1
+50,Accessories,Women,20.25,39.93,1
+51,Active,Women,21.23,45.11,2
+52,Jeans,Men,30.75,54.45,5
+53,Sweaters,Men,8.45,17.26,1
+54,Jeans,Men,13.69,32.27,1
+55,Jeans,Men,13.83,29.7,5
+56,Jeans,Men,11.16,27.08,6
+57,Dresses,Women,14.43,33.07,6
+58,Active,Women,35.3,87.55,6
+59,Tops & Tees,Women,11.51,23.9,6
+60,Jeans,Men,33.7,65.53,5
+61,Outerwear & Coats,Men,7.04,15.25,4
+62,Sweaters,Women,15.22,32.0,6
+63,Accessories,Men,24.1,42.08,3
+64,Sweaters,Women,28.43,53.11,1
+65,Jeans,Women,28.29,56.89,6
+66,Sweaters,Women,26.86,59.52,2
+67,Active,Women,17.83,31.76,7
+68,Dresses,Men,13.2,29.84,3
+69,Outerwear & Coats,Women,28.28,61.68,6
+70,Accessories,Men,19.52,34.63,1
+71,Dresses,Men,9.45,19.07,5
+72,Jeans,Women,11.01,20.63,4
+73,Outerwear & Coats,Women,11.75,23.2,4
+74,Tops & Tees,Men,26.18,50.57,2
+75,Jeans,Women,18.89,41.61,7
+76,Tops & Tees,Men,24.94,56.25,3
+77,Dresses,Women,13.93,30.42,6
+78,Accessories,Men,17.97,41.98,3
+79,Jeans,Men,30.25,54.28,1
+80,Active,Women,14.64,32.46,7
+81,Accessories,Women,24.78,49.46,2
+82,Sweaters,Men,14.5,26.73,2
+83,Accessories,Women,17.05,31.51,7
+84,Outerwear & Coats,Women,14.94,31.19,7
+85,Sweaters,Women,9.68,19.93,7
+86,Accessories,Women,29.12,50.29,3
+87,Tops & Tees,Men,15.5,29.72,6
+88,Dresses,Men,21.18,38.74,3
+89,Dresses,Women,28.19,50.12,6
+90,Dresses,Men,26.65,49.19,4
+91,Tops & Tees,Women,24.04,55.48,1
+92,Accessories,Women,18.27,36.45,3
+93,Accessories,Men,12.75,30.48,4
+94,Tops & Tees,Men,19.06,36.82,2
+95,Sweaters,Women,8.7,15.21,3
+96,Tops & Tees,Women,8.55,17.36,4
+97,Sweaters,Women,8.88,18.59,1
+98,Active,Men,9.04,22.23,2
+99,Dresses,Women,27.46,47.94,6
+100,Jeans,Women,9.79,23.38,3
+101,Active,Men,12.73,31.25,5
+102,Tops & Tees,Women,34.93,78.62,4
+103,Outerwear & Coats,Women,13.03,31.63,4
+104,Outerwear & Coats,Women,27.82,57.72,3
+105,Accessories,Women,11.35,23.02,4
+106,Jeans,Women,15.68,34.36,6
+107,Sweaters,Men,9.34,22.82,7
+108,Accessories,Men,13.41,31.93,2
+109,Jeans,Men,28.66,61.08,5
+110,Active,Men,6.11,14.88,7
+111,Active,Women,25.68,48.86,1
+112,Tops & Tees,Women,19.17,43.85,6
+113,Active,Men,12.61,27.75,4
+114,Tops & Tees,Women,8.18,17.37,7
+115,Dresses,Men,19.01,40.03,5
+116,Dresses,Men,11.51,28.75,6
+117,Sweaters,Women,18.37,43.73,2
+118,Active,Women,21.62,38.94,1
+119,Tops & Tees,Women,37.16,92.85,7
+120,Accessories,Women,16.58,33.73,4
+121,Sweaters,Women,10.69,21.91,4
+122,Accessories,Women,19.53,42.46,2
+123,Sweaters,Men,20.74,43.42,2
+124,Tops & Tees,Men,43.92,81.25,6
+125,Sweaters,Men,33.58,60.9,3
+126,Tops & Tees,Women,20.92,46.82,5
+127,Outerwear & Coats,Women,39.41,86.04,3
+128,Dresses,Women,8.88,20.01,2
+129,Accessories,Women,13.16,27.06,2
+130,Dresses,Men,12.09,23.11,7
+131,Tops & Tees,Women,13.7,31.05,7
+132,Dresses,Women,8.29,18.04,1
+133,Tops & Tees,Men,30.96,54.56,3
+134,Active,Women,13.92,34.05,4
+135,Tops & Tees,Women,8.27,17.13,3
+136,Dresses,Women,11.62,22.01,6
+137,Tops & Tees,Men,19.53,45.72,2
+138,Tops & Tees,Men,24.92,61.01,1
+139,Accessories,Women,49.02,115.38,3
+140,Tops & Tees,Men,108.03,191.07,5
+141,Jeans,Men,19.41,48.32,2
+142,Tops & Tees,Men,9.69,22.33,6
+143,Dresses,Women,4.87,12.0,1
+144,Jeans,Women,18.72,44.58,1
+145,Tops & Tees,Men,12.59,24.6,4
+146,Outerwear & Coats,Women,13.58,30.62,4
+147,Dresses,Men,13.81,27.48,3
+148,Sweaters,Men,18.03,35.61,2
+149,Accessories,Women,38.23,69.15,1
+150,Tops & Tees,Men,16.82,41.95,5
+151,Accessories,Men,19.52,35.26,3
+152,Outerwear & Coats,Men,11.13,21.77,1
+153,Sweaters,Women,6.58,15.32,3
+154,Dresses,Men,15.88,29.45,7
+155,Sweaters,Women,20.69,37.35,2
+156,Sweaters,Men,45.35,101.73,7
+157,Dresses,Men,23.37,41.33,2
+158,Outerwear & Coats,Men,31.83,66.06,2
+159,Dresses,Women,14.87,29.24,2
+160,Sweaters,Women,11.57,20.05,3
+161,Accessories,Women,10.52,22.63,1
+162,Accessories,Women,14.11,25.82,5
+163,Outerwear & Coats,Women,56.73,124.05,3
+164,Active,Men,13.32,24.49,6
+165,Jeans,Women,31.01,61.02,4
+166,Active,Men,10.28,23.42,4
+167,Accessories,Men,30.47,64.22,4
+168,Jeans,Women,21.74,47.55,2
+169,Active,Men,14.62,35.3,5
+170,Accessories,Men,15.25,37.62,1
+171,Sweaters,Women,12.41,26.84,6
+172,Tops & Tees,Women,19.84,49.17,7
+173,Jeans,Men,12.88,29.96,6
+174,Accessories,Men,10.4,19.61,4
+175,Accessories,Men,10.05,19.05,3
+176,Active,Men,22.55,42.31,7
+177,Accessories,Men,41.91,91.7,2
+178,Jeans,Women,23.53,42.01,4
+179,Active,Men,18.27,36.04,6
+180,Jeans,Women,19.03,45.02,7
+181,Accessories,Men,33.61,78.91,7
+182,Active,Women,22.78,43.41,1
+183,Accessories,Women,13.23,30.69,7
+184,Dresses,Men,34.74,70.7,1
+185,Jeans,Women,28.18,48.71,5
+186,Jeans,Men,35.88,89.54,7
+187,Tops & Tees,Women,17.15,42.55,5
+188,Sweaters,Men,11.36,19.62,7
+189,Outerwear & Coats,Men,9.16,18.13,3
+190,Sweaters,Women,40.34,95.39,3
+191,Outerwear & Coats,Men,55.75,99.29,3
+192,Dresses,Women,19.47,34.86,3
+193,Outerwear & Coats,Men,15.47,31.16,5
+194,Dresses,Men,44.0,85.95,4
+195,Dresses,Men,9.4,20.93,6
+196,Jeans,Women,9.62,23.52,3
+197,Dresses,Women,27.79,54.81,3
+198,Sweaters,Men,14.03,30.97,2
+199,Accessories,Men,19.93,38.37,4
+200,Tops & Tees,Women,19.36,35.17,7
+201,Accessories,Women,18.68,46.32,7
+202,Accessories,Women,42.32,83.44,2
+203,Accessories,Men,17.86,40.44,4
+204,Tops & Tees,Women,30.56,54.83,5
+205,Sweaters,Women,5.55,12.46,5
+206,Dresses,Men,19.1,37.46,1
+207,Jeans,Women,12.09,24.2,5
+208,Outerwear & Coats,Men,9.28,19.68,1
+209,Active,Women,12.39,23.74,1
+210,Outerwear & Coats,Men,16.99,32.02,5
+211,Dresses,Men,31.97,63.67,1
+212,Sweaters,Men,9.95,18.55,3
+213,Outerwear & Coats,Women,22.58,39.13,5
+214,Dresses,Women,14.02,29.48,5
+215,Outerwear & Coats,Men,15.83,32.13,4
+216,Dresses,Women,26.87,66.79,1
+217,Outerwear & Coats,Women,28.1,51.73,6
+218,Accessories,Women,39.63,80.28,7
+219,Jeans,Men,16.73,35.34,7
+220,Accessories,Men,10.94,26.24,6
+221,Sweaters,Men,19.06,34.02,3
+222,Sweaters,Men,20.71,43.96,7
+223,Sweaters,Women,22.17,42.4,4
+224,Outerwear & Coats,Women,9.05,21.19,1
+225,Accessories,Women,23.18,40.44,6
+226,Active,Men,18.85,43.62,3
+227,Accessories,Women,66.97,153.64,7
+228,Accessories,Men,59.9,108.01,3
+229,Active,Men,13.58,24.06,7
+230,Tops & Tees,Women,14.39,32.85,4
+231,Jeans,Men,8.33,17.2,4
+232,Jeans,Women,14.79,27.8,3
+233,Tops & Tees,Men,25.54,45.77,6
+234,Sweaters,Men,34.97,74.68,1
+235,Dresses,Men,12.7,25.76,4
+236,Dresses,Women,14.32,26.85,3
+237,Outerwear & Coats,Women,6.38,12.0,4
+238,Dresses,Women,19.03,35.18,2
+239,Active,Women,10.78,21.45,5
+240,Accessories,Women,12.04,28.75,3
+241,Sweaters,Women,13.36,23.75,2
+242,Active,Men,20.3,36.53,2
+243,Accessories,Women,7.95,14.63,5
+244,Tops & Tees,Women,7.18,17.17,2
+245,Accessories,Men,54.21,124.1,3
+246,Tops & Tees,Men,10.12,18.95,5
+247,Jeans,Men,8.51,21.05,3
+248,Tops & Tees,Men,60.89,105.67,3
+249,Jeans,Men,88.97,190.15,2
+250,Jeans,Men,10.7,20.2,3
+251,Accessories,Women,17.59,31.42,5
+252,Sweaters,Men,21.87,46.43,4
+253,Outerwear & Coats,Women,45.54,99.56,7
+254,Sweaters,Women,11.39,22.36,6
+255,Jeans,Women,16.96,33.62,1
+256,Outerwear & Coats,Women,27.95,59.0,3
+257,Active,Men,24.84,48.87,3
+258,Tops & Tees,Women,17.78,31.28,5
+259,Sweaters,Women,17.3,35.74,2
+260,Accessories,Women,7.86,18.06,7
+261,Jeans,Men,15.79,33.75,3
+262,Jeans,Women,15.65,33.23,4
+263,Accessories,Men,18.52,43.72,1
+264,Dresses,Men,12.17,28.35,7
+265,Dresses,Women,26.09,49.87,7
+266,Dresses,Men,30.96,67.15,6
+267,Dresses,Women,23.97,41.91,3
+268,Active,Women,20.72,46.69,1
+269,Active,Men,16.55,39.62,5
+270,Outerwear & Coats,Men,20.61,38.48,4
+271,Active,Women,14.45,25.87,7
+272,Active,Men,20.61,45.79,5
+273,Jeans,Women,15.91,36.47,4
+274,Tops & Tees,Men,52.73,121.66,7
+275,Sweaters,Men,45.15,91.41,6
+276,Active,Men,23.04,47.57,4
+277,Jeans,Men,11.3,25.29,1
+278,Jeans,Women,8.52,20.87,1
+279,Active,Men,36.05,74.08,4
+280,Dresses,Men,25.46,44.46,4
+281,Accessories,Men,25.92,50.1,1
+282,Dresses,Women,7.21,14.74,1
+283,Accessories,Women,26.91,64.08,5
+284,Outerwear & Coats,Women,22.0,49.4,6
+285,Dresses,Women,9.46,20.89,1
+286,Jeans,Women,15.96,29.69,4
+287,Active,Women,24.81,44.48,1
+288,Outerwear & Coats,Men,22.27,39.6,6
+289,Dresses,Women,18.91,32.76,6
+290,Tops & Tees,Men,20.97,36.35,7
+291,Outerwear & Coats,Men,19.15,33.5,5
+292,Jeans,Men,17.28,41.84,5
+293,Dresses,Women,36.72,86.43,7
+294,Accessories,Women,5.46,12.0,5
+295,Outerwear & Coats,Men,16.87,33.78,4
+296,Tops & Tees,Men,17.7,42.4,6
+297,Outerwear & Coats,Women,25.01,45.28,5
+298,Sweaters,Women,16.03,31.36,6
+299,Tops & Tees,Men,7.29,14.64,4
+300,Accessories,Men,19.8,46.08,7
+301,Outerwear & Coats,Women,44.33,99.49,1
+302,Jeans,Women,7.1,16.55,1
+303,Active,Women,34.24,61.87,1
+304,Active,Men,16.22,32.11,4
+305,Accessories,Women,19.8,37.2,5
+306,Accessories,Women,9.77,21.56,2
+307,Accessories,Men,14.94,32.01,2
+308,Active,Women,37.19,78.65,7
+309,Tops & Tees,Women,28.46,53.01,6
+310,Dresses,Women,53.77,99.76,5
+311,Jeans,Women,32.14,73.52,4
+312,Dresses,Women,27.89,48.98,3
+313,Tops & Tees,Women,42.34,100.4,1
+314,Jeans,Men,27.49,48.98,2
+315,Outerwear & Coats,Men,25.36,60.67,7
+316,Dresses,Women,14.63,32.68,3
+317,Tops & Tees,Men,22.04,39.91,5
+318,Accessories,Women,11.34,26.22,5
+319,Dresses,Men,31.46,66.31,3
+320,Accessories,Women,9.68,20.12,2
+321,Active,Men,26.28,59.16,5
+322,Jeans,Women,18.28,34.64,1
+323,Outerwear & Coats,Men,40.54,73.27,4
+324,Active,Women,32.41,58.15,7
+325,Dresses,Men,48.29,104.73,5
+326,Tops & Tees,Women,28.5,57.51,6
+327,Dresses,Men,7.21,16.21,1
+328,Accessories,Women,16.47,37.08,2
+329,Tops & Tees,Men,8.66,20.19,2
+330,Jeans,Men,16.47,28.93,3
+331,Tops & Tees,Men,49.46,88.34,2
+332,Accessories,Women,29.5,54.63,7
+333,Sweaters,Women,12.92,26.2,2
+334,Sweaters,Women,10.76,22.03,5
+335,Accessories,Women,19.4,39.17,5
+336,Jeans,Men,9.79,19.71,5
+337,Outerwear & Coats,Men,12.72,26.6,2
+338,Jeans,Men,19.36,45.68,3
+339,Jeans,Women,30.69,72.63,5
+340,Sweaters,Men,30.73,53.78,3
+341,Accessories,Men,5.84,12.0,5
+342,Outerwear & Coats,Men,26.0,45.49,1
+343,Sweaters,Women,17.19,40.03,1
+344,Dresses,Women,24.15,48.31,6
+345,Jeans,Men,40.94,93.59,5
+346,Accessories,Women,5.51,12.37,1
+347,Accessories,Women,11.27,27.8,7
+348,Dresses,Men,22.44,53.25,1
+349,Active,Men,9.11,16.12,7
+350,Tops & Tees,Men,39.67,86.64,6
+351,Sweaters,Men,24.01,47.12,7
+352,Dresses,Women,29.65,61.29,7
+353,Accessories,Women,13.27,28.11,3
+354,Jeans,Men,29.84,60.19,6
+355,Outerwear & Coats,Men,30.03,69.25,2
+356,Accessories,Women,25.27,43.73,4
+357,Tops & Tees,Men,23.96,43.77,2
+358,Tops & Tees,Women,23.82,44.64,4
+359,Sweaters,Men,11.59,23.93,7
+360,Outerwear & Coats,Women,15.17,35.48,4
+361,Dresses,Women,20.02,35.38,1
+362,Tops & Tees,Women,21.92,47.51,3
+363,Outerwear & Coats,Women,27.27,66.68,6
+364,Accessories,Men,9.92,21.49,4
+365,Outerwear & Coats,Women,19.5,35.92,4
+366,Jeans,Women,44.5,86.9,4
+367,Active,Men,13.68,25.56,3
+368,Accessories,Men,13.29,24.48,5
+369,Jeans,Women,18.84,43.0,5
+370,Active,Women,34.67,61.22,7
+371,Dresses,Women,18.54,38.72,5
+372,Sweaters,Men,41.16,79.91,7
+373,Jeans,Women,24.68,61.64,6
+374,Accessories,Women,35.38,61.13,1
+375,Active,Women,23.51,52.18,3
+376,Sweaters,Men,56.91,138.41,3
+377,Tops & Tees,Women,16.58,34.37,1
+378,Accessories,Men,5.41,12.78,2
+379,Active,Women,39.74,92.98,6
+380,Jeans,Men,15.37,29.91,3
+381,Accessories,Women,19.22,40.83,2
+382,Sweaters,Women,44.74,79.06,3
+383,Tops & Tees,Women,7.29,15.94,2
+384,Dresses,Men,10.26,19.33,2
+385,Tops & Tees,Men,7.7,15.95,1
+386,Dresses,Women,12.9,24.86,6
+387,Accessories,Women,24.89,49.0,6
+388,Accessories,Men,24.9,51.33,4
+389,Outerwear & Coats,Men,25.58,44.79,5
+390,Accessories,Women,8.17,17.69,7
+391,Dresses,Women,5.18,12.0,6
+392,Active,Men,20.69,39.64,1
+393,Sweaters,Men,16.39,29.68,7
+394,Dresses,Men,20.17,49.53,1
+395,Dresses,Men,27.22,56.6,1
+396,Dresses,Women,23.27,41.51,3
+397,Accessories,Women,31.26,58.44,6
+398,Tops & Tees,Women,25.25,43.64,1
+399,Outerwear & Coats,Women,25.53,51.5,3
+400,Tops & Tees,Women,13.55,26.11,2
+401,Outerwear & Coats,Women,15.84,34.86,3
+402,Tops & Tees,Women,24.46,42.87,7
+403,Jeans,Men,28.15,60.42,3
+404,Jeans,Women,16.51,30.98,2
+405,Sweaters,Women,24.22,51.25,1
+406,Jeans,Men,16.66,33.24,2
+407,Dresses,Men,19.1,36.07,1
+408,Sweaters,Men,29.85,60.72,5
+409,Sweaters,Men,7.24,12.86,3
+410,Dresses,Men,8.97,18.86,4
+411,Outerwear & Coats,Women,8.8,17.03,6
+412,Accessories,Women,5.54,12.0,5
+413,Sweaters,Men,12.54,26.49,2
+414,Active,Women,27.84,58.1,3
+415,Jeans,Women,13.9,32.89,3
+416,Jeans,Women,17.87,42.9,6
+417,Tops & Tees,Women,36.43,70.04,3
+418,Outerwear & Coats,Women,41.37,79.86,1
+419,Accessories,Women,19.24,37.04,6
+420,Outerwear & Coats,Men,32.69,81.0,3
+421,Outerwear & Coats,Men,18.57,40.47,1
+422,Accessories,Women,10.57,24.27,5
+423,Sweaters,Men,14.99,27.75,2
+424,Outerwear & Coats,Women,9.46,17.04,7
+425,Tops & Tees,Men,10.49,23.61,6
+426,Dresses,Men,16.44,31.6,3
+427,Active,Women,25.34,59.86,4
+428,Accessories,Men,44.56,99.13,4
+429,Accessories,Men,7.64,17.99,5
+430,Accessories,Men,21.54,47.75,1
+431,Jeans,Men,11.32,21.71,3
+432,Outerwear & Coats,Men,28.16,49.95,2
+433,Dresses,Women,15.63,35.8,5
+434,Jeans,Men,7.0,14.06,1
+435,Tops & Tees,Men,33.74,64.11,4
+436,Outerwear & Coats,Men,15.76,27.58,6
+437,Accessories,Women,14.62,28.68,7
+438,Jeans,Men,9.52,21.36,3
+439,Outerwear & Coats,Women,13.76,26.85,1
+440,Outerwear & Coats,Men,22.28,48.68,6
+441,Outerwear & Coats,Women,19.96,34.67,1
+442,Dresses,Men,21.76,46.1,1
+443,Tops & Tees,Men,24.57,46.95,7
+444,Accessories,Women,32.15,79.55,7
+445,Outerwear & Coats,Women,15.04,31.86,5
+446,Dresses,Women,9.52,17.08,6
+447,Active,Men,35.28,69.2,1
+448,Active,Men,15.39,32.06,1
+449,Sweaters,Women,40.37,71.02,3
+450,Outerwear & Coats,Women,26.31,47.51,1
+451,Dresses,Women,16.4,35.8,7
+452,Sweaters,Women,23.21,46.61,1
+453,Accessories,Men,54.92,112.51,4
+454,Active,Men,61.95,120.58,6
+455,Active,Women,18.39,39.97,6
+456,Accessories,Men,18.66,42.02,2
+457,Active,Women,39.24,69.54,4
+458,Accessories,Men,13.68,24.16,4
+459,Jeans,Women,25.5,46.21,6
+460,Tops & Tees,Men,21.85,37.93,3
+461,Jeans,Men,24.42,45.73,2
+462,Jeans,Women,13.08,24.33,6
+463,Dresses,Men,8.62,16.05,7
+464,Outerwear & Coats,Men,5.98,12.3,4
+465,Tops & Tees,Women,10.03,20.81,1
+466,Dresses,Women,13.25,29.9,4
+467,Active,Men,16.9,32.74,7
+468,Accessories,Women,50.48,111.66,7
+469,Sweaters,Women,31.56,70.69,3
+470,Tops & Tees,Women,11.46,22.67,2
+471,Tops & Tees,Men,22.07,46.58,5
+472,Sweaters,Women,13.52,30.76,6
+473,Jeans,Women,17.99,32.9,7
+474,Dresses,Men,23.64,42.6,1
+475,Tops & Tees,Women,23.26,54.08,3
+476,Outerwear & Coats,Men,12.82,31.93,4
+477,Active,Women,31.81,69.07,1
+478,Tops & Tees,Men,11.16,20.53,7
+479,Outerwear & Coats,Men,21.28,38.61,1
+480,Active,Women,68.23,160.57,5
+481,Outerwear & Coats,Men,23.46,43.5,7
+482,Active,Women,35.61,84.63,5
+483,Outerwear & Coats,Women,19.02,40.46,6
+484,Dresses,Women,30.7,52.95,2
+485,Sweaters,Men,16.21,37.29,6
+486,Outerwear & Coats,Women,14.98,35.03,3
+487,Sweaters,Women,11.93,25.06,1
+488,Sweaters,Women,24.94,48.75,3
+489,Accessories,Women,13.68,24.09,3
+490,Outerwear & Coats,Women,31.99,55.48,4
+491,Sweaters,Women,28.83,69.89,2
+492,Accessories,Women,20.0,47.07,4
+493,Sweaters,Women,17.83,32.87,3
+494,Outerwear & Coats,Men,22.16,49.39,3
+495,Sweaters,Women,18.16,32.47,5
+496,Jeans,Men,33.43,64.36,3
+497,Active,Women,5.9,14.05,6
+498,Dresses,Women,17.59,31.99,2
+499,Dresses,Women,5.56,12.87,7
+500,Dresses,Women,8.05,16.91,3
+501,Jeans,Women,40.68,81.46,1
+502,Dresses,Men,30.85,62.95,2
+503,Accessories,Women,13.56,25.9,6
+504,Dresses,Women,8.71,16.84,7
+505,Outerwear & Coats,Men,6.94,12.0,2
+506,Accessories,Women,16.54,28.53,5
+507,Jeans,Women,71.8,145.65,5
+508,Dresses,Women,20.39,48.87,1
+509,Dresses,Women,15.02,28.28,4
+510,Dresses,Women,28.61,49.69,5
+511,Accessories,Men,7.46,16.31,7
+512,Tops & Tees,Men,15.78,32.67,6
+513,Accessories,Women,19.36,40.64,1
+514,Jeans,Men,15.02,36.7,2
+515,Sweaters,Men,30.97,59.44,4
+516,Active,Women,21.56,46.5,2
+517,Outerwear & Coats,Men,30.1,55.57,4
+518,Outerwear & Coats,Men,14.49,26.35,1
+519,Sweaters,Men,34.53,63.04,1
+520,Active,Men,44.77,94.25,1
+521,Active,Women,10.33,22.57,3
+522,Jeans,Women,12.63,23.61,6
+523,Active,Men,43.65,80.21,2
+524,Accessories,Women,16.91,34.63,7
+525,Jeans,Women,46.69,83.27,2
+526,Dresses,Men,12.85,30.16,1
+527,Dresses,Women,47.81,85.65,3
+528,Accessories,Women,17.26,41.36,6
+529,Outerwear & Coats,Men,18.97,44.35,1
+530,Dresses,Women,45.13,90.98,1
+531,Sweaters,Women,13.0,31.53,6
+532,Jeans,Men,9.39,22.93,5
+533,Sweaters,Women,12.03,30.06,3
+534,Sweaters,Women,23.61,49.34,6
+535,Sweaters,Women,8.77,16.26,6
+536,Active,Men,22.19,54.63,3
+537,Sweaters,Women,14.8,28.61,4
+538,Sweaters,Women,39.65,72.33,1
+539,Accessories,Women,5.16,12.0,3
+540,Tops & Tees,Women,10.64,24.96,5
+541,Dresses,Men,8.45,15.22,2
+542,Active,Women,13.39,24.42,7
+543,Outerwear & Coats,Men,21.91,44.09,7
+544,Sweaters,Women,19.08,34.86,2
+545,Sweaters,Women,13.95,33.47,3
+546,Active,Men,16.6,35.25,2
+547,Tops & Tees,Women,22.93,43.03,4
+548,Tops & Tees,Women,9.86,22.09,1
+549,Dresses,Men,30.39,56.76,3
+550,Active,Women,27.18,55.39,4
+551,Sweaters,Women,25.44,47.55,5
+552,Active,Men,25.27,52.25,5
+553,Accessories,Women,21.12,45.29,2
+554,Accessories,Women,51.79,117.84,6
+555,Active,Women,16.05,36.68,5
+556,Tops & Tees,Women,17.4,32.5,6
+557,Active,Women,10.71,25.42,4
+558,Tops & Tees,Men,9.06,21.81,7
+559,Active,Women,8.38,19.41,3
+560,Sweaters,Men,10.18,23.6,6
+561,Tops & Tees,Women,20.29,37.01,2
+562,Dresses,Women,21.81,46.24,2
+563,Jeans,Women,22.88,39.57,4
+564,Sweaters,Men,10.72,25.25,4
+565,Dresses,Women,32.67,63.12,6
+566,Dresses,Women,27.78,57.78,3
+567,Dresses,Men,16.59,35.24,7
+568,Outerwear & Coats,Men,14.98,26.87,3
+569,Active,Women,29.94,52.02,4
+570,Sweaters,Men,23.77,42.67,7
+571,Tops & Tees,Women,7.54,17.35,4
+572,Jeans,Women,16.3,37.06,5
+573,Tops & Tees,Women,23.02,44.44,7
+574,Outerwear & Coats,Women,10.6,23.46,7
+575,Tops & Tees,Women,22.73,42.71,4
+576,Active,Men,8.68,17.29,3
+577,Jeans,Women,40.05,80.23,2
+578,Sweaters,Men,41.97,76.43,4
+579,Outerwear & Coats,Men,17.68,33.49,7
+580,Accessories,Men,19.02,46.99,4
+581,Sweaters,Men,4.91,12.0,3
+582,Outerwear & Coats,Men,10.35,20.37,1
+583,Dresses,Men,15.96,32.73,3
+584,Jeans,Women,9.53,21.33,2
+585,Jeans,Women,27.09,56.99,7
+586,Accessories,Women,61.91,115.41,4
+587,Sweaters,Women,11.05,20.14,1
+588,Outerwear & Coats,Women,12.16,24.27,1
+589,Outerwear & Coats,Men,20.55,43.79,6
+590,Outerwear & Coats,Women,41.88,93.33,7
+591,Tops & Tees,Men,9.7,19.64,6
+592,Tops & Tees,Women,20.15,44.12,1
+593,Tops & Tees,Women,52.54,104.76,1
+594,Dresses,Women,8.09,15.51,2
+595,Outerwear & Coats,Women,7.83,19.02,6
+596,Accessories,Women,12.2,30.48,6
+597,Sweaters,Women,12.66,28.9,6
+598,Sweaters,Women,33.75,60.16,1
+599,Outerwear & Coats,Women,22.69,43.94,2
+600,Active,Women,6.24,14.49,7
