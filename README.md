@@ -9,6 +9,8 @@
 
 Dual-engine product-analytics warehouse designed for **`bigquery-public-data.thelook_ecommerce`** on **Google BigQuery Sandbox** (`ecommerce_mart`) with a verified local **DuckDB + Hive-Partitioned Parquet** execution engine, implementing 30-minute `LAG()` clickstream sessionization, step-by-step conversion funnels, duplicate grain auditing, return-adjusted gross margin tracking, and Month 0–12 cumulative LTV cohorts.
 
+
+**Live Streamlit App:** [https://pritampalit-official-ecommerce-funnel-cohort-warehou-app-gxo6ki.streamlit.app/](https://pritampalit-official-ecommerce-funnel-cohort-warehou-app-gxo6ki.streamlit.app/)
 </div>
 
 ---
